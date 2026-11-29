@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at_bjt": "2026-11-22T20:30:00+08:00",
+  "updated_at_bjt": "2026-11-29T20:45:00+08:00",
   "reports": [
     {
       "report_date": "2026-10-29",
@@ -761,6 +761,29 @@
       "commit_sha": null,
       "revision": 1,
       "coverage_note": "No W47 morning/evening archives (on-demand mode since 2026-11-13); candidates from 2026-11-13 reports; W46 weekly failed and not archived."
+    },
+    {
+      "report_date": "2026-11-29",
+      "report_week": "2026-W48",
+      "edition": "weekly",
+      "generated_at_bjt": "2026-11-29T20:45:00+08:00",
+      "markdown_path": "reports/2026/11/2026-W48_weekly.md",
+      "json_path": "reports/2026/11/2026-W48_weekly.json",
+      "latest_markdown_path": "latest/weekly.md",
+      "latest_json_path": "latest/weekly.json",
+      "status_path": "status/weekly_latest.json",
+      "status": "published",
+      "archive_status": "success",
+      "ci_validation_status": "pending_or_unverified",
+      "regime": "w48_thanksgiving_short_week_ai_bounce_huang_reinstated_spx_plus5_6_vix_23_8_nvda_plus19_9_pce_core_3_3_gdp_4_3_dec_hike_priced_china_friday_policy_put_chinext_plus10_5_gold_plus4_4_ai_window_untestable_worth_taking_risk_false",
+      "worth_taking_risk": false,
+      "wechat_escalate": false,
+      "top_opportunity": "AI-CASHFLOW-VS-CAPEX-BETA-20261028",
+      "hit_rate_triggered_among_resolved": null,
+      "prompt_version": "weekly_v1",
+      "commit_sha": null,
+      "revision": 1,
+      "coverage_note": "No W48 morning/evening archives and no new on-demand batch (on-demand mode since 2026-11-13); candidates from W47 weekly action list; W46 weekly failed and not archived; official AI 30-minute window untestable."
     }
   ],
   "merge_note": "Preserved every existing morning/evening/weekly entry from the remote main manifest at a0bdeed3535f7a30197bca00b026527d8d56419e (17 entries through 2026-11-09 evening). Appended 2026-11-10 morning. No 2026-11-05 morning entry because that archive does not exist. No Saturday or Sunday daily entries. Do not invent a 2026-11-05 morning file.",
