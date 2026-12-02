@@ -1,14 +1,14 @@
-# Grok 按需三报告归档
+# Grok 按需四报告归档
 
-当前人工入口见[Registry START_HERE](https://github.com/farfromexact/AI-prompt-repository/blob/main/START_HERE.md#grok)。Grok完成全球、商品、Free Report三份完整正文，一次提交到`inbox/grok/<唯一英文或数字文件名>.md`，以`<!-- radar:global -->`、`<!-- radar:commodities -->`、`<!-- radar:free -->`按顺序分隔。三篇必须齐全且非空；模型只做研究与交付，六个Markdown/JSON文件、哈希、工程校验、回读、时间批次和索引由后台工具完成。
+Grok 的完整研究包括全球、商品、Free Report 和 A 股收盘 Radar。每次运行独立研究四篇，使用一个北京时间信息截点。A 股从 `farfromexact/China-Equity-Engine` 读取股票摘要，并只回查 Grok 自己的历史报告。[Grok 启动语](https://github.com/farfromexact/AI-prompt-repository/blob/main/START_HERE.md#grok) · [最新报告目录](latest/) · [历史索引](manifests/runs.json)
 
-Free Report自主选题、自由结构，不强加全球/商品的固定章节、覆盖、评分、交易卡或行动模板。三份报告只检索本仓北京时间2026年11月15日（含）之后的有效历史，不读取GPT报告仓；没有本仓Free Report前序就独立研究。Physical/External已退役，按Registry规则独立检索外部事实，不视为数据仓漏采。
+四篇共用一份 `inbox/grok/radar-full-<标识>.md` 收件。后台依次读取 `global`、`commodities`、`free`、`china_equity` 标记，在同一个 `reports/YYYY/MM/DD/<run_id>/` 目录归档四篇 Markdown 和四份 JSON，回读原件后更新 `latest/`。历史目录和最新目录中，A 股的文件名为 `china_equity.md` 和 `china_equity.json`。
 
-`Archive Grok Inbox`只处理人工收件或手动重试，不定时生成研究，不采集，不下单。归档结果见`receipts/grok/<同名文件>.json`；仅`archived`表示完整批次已写入。工具保存原文，不虚构数据版本、研究截点或研究复核。
+完整四篇的归档格式为 `grok_text_archive_v3`。指定原三篇时用 `radar-<标识>.md`，只做 A 股用 `china-equity-<标识>.md`。在 `latest/run.json` 的 `report_runs` 查各篇对应的 run_id，经 `manifests/runs.json` 定位历史原件。旧指针各篇共用顶层 run_id。回执位于 `receipts/grok/`，状态为 `archived` 时可从回执获取该次报告的链接。
 
-新报告仍在`reports/YYYY/MM/DD/{run_id}/`，新文本批次使用`grok_text_archive_v2`，同一批次包含三份正文及对应JSON。`manifests/runs.json`与`latest/run.json`在实际收到新报告时转为v2，旧记录和旧报告原样保留。旧`grok_text_archive_v1`双报告按原格式校验和返回已有回执，不补造历史Free Report；新提交必须三篇齐全。撤回台账继续有效，旧结构化报告继续按原证据/Schema校验，新文本批次按字节、正文一致性、回执及索引校验。较旧批次或旧双报告重试不能回退latest，工程存档成功不认证投资判断。
+各篇从本仓北京时间 2026 年 11 月 15 日起的有效历史选择前序，首期依据当时可核的资料独立成稿。Free Report 自主选题。股市判断在 A 股报告中保留原始数据链接、市场日期和证据局限。
 
-维护者可手动运行收件工作流的`check`模式：只在临时本地Git仓库测试合成正文，再只读审计已有档案，不把测试报告写入本仓。`publish`模式只重试已有人工提交。校验包固定Registry提交及文件哈希，见`config/grok-publication.json`。
+`Archive Grok Inbox` 响应人工提交。维护者可手动运行 `check` 模式，在临时 Git 仓测试四篇归档并只读复核已有档案。旧结构化报告、双篇和三篇历史继续按各自当期合同校验。校验包的源提交及文件哈希见 `config/grok-publication.json`。
 
 下方为历史晨晚流程说明，保留原自动化及报告入口；它不是当前按需启动步骤。
 

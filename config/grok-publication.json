@@ -2,10 +2,10 @@
   "schema_version": 1,
   "archive_repository": "farfromexact/Global-Cross-Asset-Radar-Grok",
   "registry_repository": "farfromexact/AI-prompt-repository",
-  "validator_registry_commit": "ac909d496c3bab32fe30f90749c510d98489e964",
+  "validator_registry_commit": "0bcbb4533bb5d950da48059cbeb9f86283ecab76",
   "validation_mode": "audit_only",
   "validator_files_sha256": {
-    "validation/scripts/grok_text_publish.py": "b767a83d95e3906d181ea54054d11634c3869c607b9d3e7b67a2ac2c00682b27",
+    "validation/scripts/grok_text_publish.py": "a7852d298bc310870c24f1ca53731d282ddda3b39d92cd259282f806f2370135",
     "validation/scripts/report_render.py": "6edae6095e0825e6a88aaf83c3f877309d52f2b44cdef8985749f4ec57ce5c4b",
     "validation/scripts/grok_publish.py": "52c32b6531635270a4f022c6eda2a4d594ae2e0d02d4ab509f32e9db86cc13a9",
     "validation/scripts/grok_research_gate.py": "4067345b52817aebb4fe1b17db0992cbf10851b0b28f72bdf652fc7b9ff1ed99",
@@ -24,6 +24,6 @@
     "validation/audit/decision-research/legacy_grok_contract/run_manifest.schema.json": "ebf881bf427dc3acc8c7d67488eff02de16fa7898749da191987ba4bc9e1eaad"
   },
   "publication": "Manual inbox/grok Markdown archived by scripts/grok_text_publish.py",
-  "text_publisher_sha256": "b767a83d95e3906d181ea54054d11634c3869c607b9d3e7b67a2ac2c00682b27",
+  "text_publisher_sha256": "a7852d298bc310870c24f1ca53731d282ddda3b39d92cd259282f806f2370135",
   "research_automation_enabled": false
 }

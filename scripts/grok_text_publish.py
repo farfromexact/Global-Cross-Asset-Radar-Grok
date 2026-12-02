@@ -1,4 +1,4 @@
-"""Publish three Markdown reports from the manual Grok inbox. Standard library only.
+"""Publish Grok Radar Markdown submissions and audit their per-domain latest files.
 
 The same file is deployed to the report repository. No model, scheduler, data
 collector, or research-quality certification is involved.
@@ -17,10 +17,16 @@ import tempfile
 REPOSITORY = 'farfromexact/Global-Cross-Asset-Radar-Grok'
 REMOTE = 'https://github.com/' + REPOSITORY + '.git'
 DOMAINS = ('global', 'commodities', 'free')
-FORMAT = 'grok_text_archive_v2'
-FORMAT_DOMAINS = {'grok_text_archive_v1': ('global', 'commodities'), FORMAT: DOMAINS}
+ALL_DOMAINS = (*DOMAINS, 'china_equity')
+PAIR = ('global', 'commodities')
+EQUITY = ('china_equity',)
+FORMATS = {ALL_DOMAINS: 'grok_text_archive_v3', DOMAINS: 'grok_text_archive_v2', EQUITY: 'grok_china_equity_text_v1'}
+FORMAT_DOMAINS = {fmt: domains for domains, fmt in FORMATS.items()}
+FORMAT_DOMAINS['grok_text_archive_v1'] = PAIR
 BJT = timezone(timedelta(hours=8))
-MARKER = re.compile(r'^<!-- radar:(global|commodities|free) -->\r?\n', re.M)
+MARKER = re.compile(r'^<!-- radar:([a-z][a-z0-9_-]*) -->(?:\r?\n|\Z)', re.M)
+LEGACY_MARKER = re.compile(r'^<!-- radar:(global|commodities|free) -->\r?\n', re.M)
+EXAMPLES = {'全球报告全文', '商品报告全文', 'Free Report 全文', 'A 股报告全文'}
 
 
 def require(ok, message):
@@ -46,19 +52,30 @@ def iso(value):
     return value.astimezone(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
 
 
-def parse_submission(raw, domains=DOMAINS):
+def parse_submission(raw, domains=None, *, filename=''):
     require(len(raw) <= 4_000_000, 'Submission exceeds 4 MB')
     text = raw.decode('utf-8-sig')
     require('\x00' not in text, 'NUL byte in report')
-    markers = list(MARKER.finditer(text))
-    require([m.group(1) for m in markers] == list(domains),
-            'Expected exactly ' + ', '.join(domains) + ' report markers in that order')
+    # An archived v1/v2 inbox must remain readable under its original marker grammar.
+    grammar = LEGACY_MARKER if domains in (PAIR, DOMAINS) else MARKER
+    markers = list(grammar.finditer(text))
+    found = tuple(m[1] for m in markers)
+    if domains is None:
+        require(found in FORMATS, 'Expected global, commodities, free with optional china_equity, or china_equity alone')
+        if filename.startswith('radar-full-'):
+            require(found == ALL_DOMAINS, 'Full Grok run requires all four reports, including china_equity')
+        if filename.startswith('china-equity-'):
+            require(found == EQUITY, 'Standalone equity submission requires china_equity alone')
+    else:
+        require(found == domains, 'Archived report markers differ from the declared format')
     require(not text[:markers[0].start()].strip(), 'Unexpected content before first report')
     reports = {}
     for i, match in enumerate(markers):
         end = markers[i + 1].start() if i + 1 < len(markers) else len(text)
         body = text[match.end():end]
         require(body.strip(), 'Empty report: ' + match.group(1))
+        if domains is None:
+            require(body.strip() not in EXAMPLES, 'Unfilled delivery example: ' + match.group(1))
         reports[match.group(1)] = body
     return reports
 
@@ -172,11 +189,39 @@ def order(record):
     return utc(stamp), record['run_id']
 
 
+def latest_runs(rows):
+    # Earlier paired/triple reports shared one core pointer. Their ordering stays intact.
+    core = max((r for r in rows if r.get('archive_format') != FORMATS[EQUITY]), key=order, default=None)
+    origins = {}
+    if core:
+        for domain in FORMAT_DOMAINS.get(core.get('archive_format'), PAIR):
+            if domain != 'china_equity':
+                origins[domain] = core['run_id']
+    equity = max((r for r in rows if r.get('archive_format') in (FORMATS[EQUITY], FORMATS[ALL_DOMAINS])),
+                 key=order, default=None)
+    if equity:
+        origins['china_equity'] = equity['run_id']
+    return origins
+
+
+def check_latest_pointer(latest, rows):
+    if not rows:
+        require(latest is None, 'Empty index must not advertise latest')
+        return
+    newest = max(rows, key=order)
+    origins = latest_runs(rows)
+    require(latest is not None and latest['run_id'] == newest['run_id'] and latest['manifest'] == newest['manifest']
+            and latest['archive_repository'] == REPOSITORY and set(latest['reports']) == set(origins), 'Latest and index disagree')
+    # Only the older, single-run pointers may omit per-report provenance.
+    if 'report_runs' in latest or 'china_equity' in origins:
+        require(latest.get('report_runs') == origins, 'Latest report sources disagree with history')
+
+
 def make_receipt(manifest, manifest_ref, source_hash):
     domains = archive_domains(manifest)
     return {'status': 'archived', 'archive_format': manifest['archive_format'], 'archive_repository': REPOSITORY, 'run_id': manifest['run_id'],
             'submission_sha256': source_hash, 'manifest': manifest_ref,
-            'verification': 'six_report_files_read_back' if len(domains) == 3 else 'four_report_files_read_back',
+            'verification': {1: 'two', 2: 'four', 3: 'six', 4: 'eight'}[len(domains)] + '_report_files_read_back',
             'research_quality': 'not_certified_by_archive_tool',
             'reports': {d: 'https://github.com/' + REPOSITORY + '/blob/main/' +
                         manifest['reports'][d]['markdown']['path'] for d in domains}}
@@ -198,8 +243,9 @@ def publish(store, path):
     withdrawn = read_json(store, 'manifests/withdrawn_runs.json', {'runs': []})
     withdrawn_ids = {row['run_id'] for row in withdrawn['runs']}
     require(not withdrawn_ids.intersection(row['run_id'] for row in rows), 'Withdrawn batch in success index')
-    previous = read_json(store, receipt_name)
-    if previous and previous.get('status') == 'archived':
+    current = read_json(store, receipt_name)
+    previous = current if current and current.get('status') == 'archived' else (current or {}).get('archived_receipt')
+    if previous:
         require(previous['submission_sha256'] == content_hash, 'Published inbox file changed; use a new filename')
         archived = check_archived(store, previous['manifest'])
         require(previous['run_id'] == archived['run_id'] and previous['archive_format'] == archived['archive_format']
@@ -207,9 +253,11 @@ def publish(store, path):
         parse_submission(raw, archive_domains(archived))
         require(any(row['run_id'] == previous['run_id'] and row['manifest'] == previous['manifest'] for row in rows),
                 'Published receipt missing from run index')
+        if previous != current:
+            store.commit({receipt_name: encode(previous)}, 'Restore verified Grok archive receipt')
         return previous
-    # Archived v1 pairs are read-only above; every new submission needs all three.
-    bodies = parse_submission(raw)
+    bodies = parse_submission(raw, filename=PurePosixPath(path).name)
+    archive_format = FORMATS[tuple(bodies)]
     for row in rows:
         if row.get('submission_sha256') == content_hash:
             manifest = check_archived(store, row['manifest'])
@@ -223,7 +271,7 @@ def publish(store, path):
     run_id = submitted.astimezone(BJT).strftime('%Y%m%dT%H%M%S+0800_') + content_hash[:32]
     require(run_id not in withdrawn_ids, 'Withdrawn run_id cannot be republished')
     base = 'reports/' + submitted.astimezone(BJT).strftime('%Y/%m/%d/') + run_id
-    manifest = {'archive_format': FORMAT, 'run_id': run_id, 'archive_mode': 'production',
+    manifest = {'archive_format': archive_format, 'run_id': run_id, 'archive_mode': 'production',
                 'archive_repository': REPOSITORY,
                 'submitted_at_utc': source['submitted_at_utc'], 'source': source,
                 'submission_sha256': content_hash, 'archive_status': 'prepared',
@@ -243,6 +291,8 @@ def publish(store, path):
     stage = {base + '/' + name: data for name, data in files.items()}
     manifest_path = base + '/run_manifest.json'
     stage[manifest_path] = encode(manifest)
+    latest = read_json(store, 'latest/run.json')
+    check_latest_pointer(latest, rows)
     for name, data in stage.items():
         existing = store.read(name)
         require(existing is None or existing == data, 'Immutable archive conflict: ' + name)
@@ -251,30 +301,33 @@ def publish(store, path):
     manifest_raw = encode(manifest)
     manifest_ref = {'path': manifest_path, 'sha256': digest(manifest_raw)}
     entry = {key: manifest[key] for key in ('run_id', 'submitted_at_utc', 'archived_at_utc', 'submission_sha256')}
-    entry.update(manifest=manifest_ref, batch_status='complete', archive_format=FORMAT)
+    entry.update(manifest=manifest_ref, batch_status='complete', archive_format=archive_format)
     require(run_id not in {row['run_id'] for row in rows}, 'Conflicting run_id')
     index = {**before, 'schema_version': 'radar_runs_v2', 'runs': [*rows, entry]}
-    latest = read_json(store, 'latest/run.json')
-    if latest:
-        require(any(row['run_id'] == latest['run_id'] and row['manifest'] == latest['manifest'] for row in rows),
-                'Latest and index disagree; preserve them for repair')
-    promote = all(order(entry) >= order(row) for row in rows)
-    if latest:
-        promote = promote and order(entry) >= order(latest)
+    origins = latest_runs(index['runs'])
+    promote = run_id in origins.values()
     receipt = make_receipt(manifest, manifest_ref, content_hash)
     receipt['latest_promoted'] = promote
     changes = {manifest_path: manifest_raw, 'manifests/runs.json': encode(index), receipt_name: encode(receipt)}
     if promote:
+        newest = max(index['runs'], key=order)
+        refs = dict(latest['reports']) if latest else {}
+        for domain, origin in origins.items():
+            if origin == run_id:
+                refs[domain] = {}
+                for kind, ref in manifest['reports'][domain].items():
+                    name = PurePosixPath(ref['path']).name
+                    refs[domain][kind] = {**ref, 'path': 'latest/' + name}
+                    changes['latest/' + name] = files[name]
         pointer = {'schema_version': 'radar_latest_v2', 'archive_mode': 'production',
-                   'archive_repository': REPOSITORY,
-                   'run_id': run_id, 'submitted_at_utc': source['submitted_at_utc'], 'manifest': manifest_ref,
-                   'reports': {d: {kind: {**ref, 'path': 'latest/' + PurePosixPath(ref['path']).name}
-                                  for kind, ref in refs.items()} for d, refs in manifest['reports'].items()}}
-        changes.update({'latest/' + name: data for name, data in files.items()})
+                   'archive_repository': REPOSITORY, 'run_id': newest['run_id'],
+                   'submitted_at_utc': iso(order(newest)[0]), 'manifest': newest['manifest'],
+                   'report_runs': origins, 'reports': {d: refs[d] for d in origins}}
         changes['latest/run.json'] = encode(pointer)
-        changes['status/on_demand_latest.json'] = encode({'status': 'archived', 'run_id': run_id,
-            'archive_repository': REPOSITORY, 'archive_format': FORMAT,
-            'research_quality': 'not_certified_by_archive_tool'})
+        if newest['run_id'] == run_id:
+            changes['status/on_demand_latest.json'] = encode({'status': 'archived', 'run_id': run_id,
+                'archive_repository': REPOSITORY, 'archive_format': archive_format,
+                'research_quality': 'not_certified_by_archive_tool'})
     store.commit(changes, 'Publish verified Grok batch and preserve archive history')
     return receipt
 
@@ -315,13 +368,11 @@ def audit_archive(directory, legacy_checker):
         manifests[row['run_id']] = manifest
     legacy_checker({**index, 'schema_version': 'radar_runs_v1', 'runs': legacy})
     latest = read_json(store, 'latest/run.json')
+    check_latest_pointer(latest, rows)
     if rows:
-        newest = max(rows, key=order)
-        manifest = manifests[newest['run_id']]
-        domains = archive_domains(manifest) if 'archive_format' in manifest else ('global', 'commodities')
-        require(latest is not None and latest['run_id'] == newest['run_id'] and latest['manifest'] == newest['manifest']
-                and latest['archive_repository'] == REPOSITORY and set(latest['reports']) == set(domains), 'Latest and index disagree')
-        for domain in domains:
+        origins = latest_runs(rows)
+        for domain, run_id in origins.items():
+            manifest = manifests[run_id]
             for kind, ext in (('markdown', 'md'), ('json', 'json')):
                 ref = latest['reports'][domain][kind]
                 original = manifest['reports'][domain][kind]
@@ -329,7 +380,7 @@ def audit_archive(directory, legacy_checker):
                 data = store.read(ref['path'])
                 require(data is not None and digest(data) == ref['sha256'], 'Latest byte mismatch')
     else:
-        require(latest is None and all(store.read('latest/' + d + '.' + ext) is None for d in DOMAINS for ext in ('md', 'json')),
+        require(latest is None and all(store.read('latest/' + d + '.' + ext) is None for d in ALL_DOMAINS for ext in ('md', 'json')),
                 'Empty index must not advertise latest')
     return {'status': 'passed', 'text_batches': len(rows) - len(legacy), 'legacy_batches': len(legacy),
             'withdrawn_batches': len(withdrawn), 'research_quality': 'not_certified_by_archive_tool'}
@@ -351,7 +402,12 @@ def process_inbox(store):
                 target = receipt_path(path)
             except ValueError:
                 continue  # An invalid filename must not starve other submissions.
-            store.commit({target: encode(failure)}, 'Record Grok submission failure without publishing reports')
+            current = read_json(store, target, {})
+            binding = current if current.get('status') == 'archived' else current.get('archived_receipt')
+            if binding:
+                failure['archived_receipt'] = binding
+            if failure != current:
+                store.commit({target: encode(failure)}, 'Record Grok submission failure without publishing reports')
     return {'receipts': receipts, 'errors': errors}
 
 
@@ -370,7 +426,7 @@ def smoke_test():
         source = seed / 'inbox/grok/synthetic.md'
         source.parent.mkdir(parents=True)
         source.write_bytes(''.join('<!-- radar:' + d + ' -->\n# Synthetic ' + d + '\nOffline test only.\n'
-                                  for d in DOMAINS).encode())
+                                  for d in ALL_DOMAINS).encode())
         git('-C', seed, 'add', '--', 'inbox/grok/synthetic.md')
         git('-C', seed, 'commit', '-m', 'Synthetic inbox only')
         git('-C', seed, 'remote', 'add', 'origin', remote)
@@ -378,16 +434,19 @@ def smoke_test():
         store = GitStore(root / 'publisher', str(remote))
         first = process_inbox(store)
         require(not first['errors'], 'Synthetic publication failed')
-        require(first['receipts'][0]['verification'] == 'six_report_files_read_back', 'Incomplete three-report receipt')
+        require(first['receipts'][0]['verification'] == 'eight_report_files_read_back', 'Incomplete four-report receipt')
         again = GitStore(root / 'retry', str(remote))
         second = process_inbox(again)
         require(first == second, 'Retry changed the receipt')
         require(len(read_json(again, 'manifests/runs.json')['runs']) == 1, 'Retry duplicated batch')
         pointer = read_json(again, 'latest/run.json')
-        require(set(pointer['reports']) == set(DOMAINS), 'Missing latest report')
-        for refs in pointer['reports'].values():
-            for ref in refs.values():
-                require(digest(again.read(ref['path'])) == ref['sha256'], 'Latest readback mismatch')
+        archived = check_archived(again, first['receipts'][0]['manifest'])
+        require(set(pointer['reports']) == set(ALL_DOMAINS) and
+                pointer['report_runs'] == dict.fromkeys(ALL_DOMAINS, archived['run_id']), 'Missing latest report')
+        for domain, refs in pointer['reports'].items():
+            for kind, ref in refs.items():
+                require(digest(again.read(ref['path'])) == ref['sha256'] == archived['reports'][domain][kind]['sha256'],
+                        'Latest readback mismatch')
     return {'test': 'passed', 'scope': 'disposable_local_git_remote', 'production_reports_written': False}
 
 
@@ -401,7 +460,7 @@ def main():
         print(json.dumps(smoke_test()))
         return 0
     if args.check:
-        reports = parse_submission(args.check.read_bytes())
+        reports = parse_submission(args.check.read_bytes(), filename=args.check.name)
         print(json.dumps({'valid': True, 'characters': {d: len(t) for d, t in reports.items()}}, ensure_ascii=False))
         return 0
     require(args.publish_inbox, 'Choose --check FILE or --publish-inbox')
