@@ -24,6 +24,18 @@
       },
       "batch_status": "complete",
       "archive_format": "grok_text_archive_v2"
+    },
+    {
+      "run_id": "20261202T211359+0800_f27566529a32b54be5080408b9b980e8",
+      "submitted_at_utc": "2026-12-02T13:13:59Z",
+      "archived_at_utc": "2026-12-02T13:14:12Z",
+      "submission_sha256": "f27566529a32b54be5080408b9b980e8679bfbd17182ce2951842b290b3776f9",
+      "manifest": {
+        "path": "reports/2026/12/02/20261202T211359+0800_f27566529a32b54be5080408b9b980e8/run_manifest.json",
+        "sha256": "c54395406c651d70e499d5d42566c29c3d244ed326fd8c3c0374035cf965457d"
+      },
+      "batch_status": "complete",
+      "archive_format": "grok_text_archive_v3"
     }
   ],
   "schema_version": "radar_runs_v2"
