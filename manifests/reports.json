@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at_bjt": "2026-11-29T20:45:00+08:00",
+  "updated_at_bjt": "2026-12-06T21:05:00+08:00",
   "reports": [
     {
       "report_date": "2026-10-29",
@@ -784,8 +784,31 @@
       "commit_sha": null,
       "revision": 1,
       "coverage_note": "No W48 morning/evening archives and no new on-demand batch (on-demand mode since 2026-11-13); candidates from W47 weekly action list; W46 weekly failed and not archived; official AI 30-minute window untestable."
+    },
+    {
+      "report_date": "2026-12-06",
+      "report_week": "2026-W49",
+      "edition": "weekly",
+      "generated_at_bjt": "2026-12-06T21:05:00+08:00",
+      "markdown_path": "reports/2026/12/2026-W49_weekly.md",
+      "json_path": "reports/2026/12/2026-W49_weekly.json",
+      "latest_markdown_path": "latest/weekly.md",
+      "latest_json_path": "latest/weekly.json",
+      "status_path": "status/weekly_latest.json",
+      "status": "published",
+      "archive_status": "success",
+      "ci_validation_status": "pending_or_unverified",
+      "regime": "w49_ai_governance_and_earnings_doubt_nfp_minus6k_spx_flat_nasdaq_plus0_2_friday_selloff_nvda_10q_delay_msft_minus8_7_ust10y_5_08_real_2_95_gold_plus3_2_btc_minus24_china_smallcap_reversal_chinext_minus3_7_fomc_dec9_hike_priced_worth_taking_risk_false",
+      "worth_taking_risk": false,
+      "wechat_escalate": false,
+      "top_opportunity": null,
+      "hit_rate_triggered_among_resolved": 0.3333,
+      "prompt_version": "weekly_v1",
+      "commit_sha": null,
+      "revision": 1,
+      "coverage_note": "No W49 morning/evening archives (on-demand mode since 2026-11-13); one on-demand batch 20261202T211359+0800_f27566529a32b54be5080408b9b980e8; candidates from W48 weekly action list B + on-demand cards; AI pair official window testable (triggered 12-02, then archived); W46 weekly failed and not archived."
     }
   ],
   "merge_note": "Preserved every existing morning/evening/weekly entry from the remote main manifest at a0bdeed3535f7a30197bca00b026527d8d56419e (17 entries through 2026-11-09 evening). Appended 2026-11-10 morning. No 2026-11-05 morning entry because that archive does not exist. No Saturday or Sunday daily entries. Do not invent a 2026-11-05 morning file.",
-  "note": "Appended 2026-11-13 morning. No 2026-11-05 morning entry because that archive does not exist. No Saturday or Sunday daily entries. Do not invent a 2026-11-05 morning file. Appended 2026-W47 weekly (2026-11-22). No 2026-W46 weekly entry because that run failed and was never archived."
+  "note": "Appended 2026-11-13 morning. No 2026-11-05 morning entry because that archive does not exist. No Saturday or Sunday daily entries. Do not invent a 2026-11-05 morning file. Appended 2026-W47 weekly (2026-11-22). No 2026-W46 weekly entry because that run failed and was never archived. Appended 2026-W49 weekly (2026-12-06)."
 }

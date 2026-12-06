@@ -3,48 +3,56 @@
   "status": "published",
   "edition": "weekly",
   "report_type": "weekly",
-  "report_week": "2026-W48",
-  "iso_week": "2026-W48",
-  "report_date": "2026-11-29",
-  "week_start": "2026-11-23",
-  "week_end": "2026-11-29",
+  "report_week": "2026-W49",
+  "iso_week": "2026-W49",
+  "report_date": "2026-12-06",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
   "trading_window": {
-    "start": "2026-11-23",
-    "end": "2026-11-27",
-    "weekly_change_basis": "2026-11-20 close vs 2026-11-27 close",
-    "us_thanksgiving_closed": "2026-11-26",
-    "us_equity_early_close_et": "13:00",
-    "us_bond_early_close_et": "14:00"
+    "start": "2026-11-30",
+    "end": "2026-12-04",
+    "weekly_change_basis": "2026-11-27 close/settle vs 2026-12-04 close/settle",
+    "full_five_day_week_us_cn_hk": true
   },
   "timezone": "Asia/Shanghai",
-  "generated_at_bjt": "2026-11-29T20:45:00+08:00",
-  "as_of_bjt": "2026-11-29T20:40:00+08:00",
+  "generated_at_bjt": "2026-12-06T21:05:00+08:00",
+  "as_of_bjt": "2026-12-06T20:45:00+08:00",
   "title": "全球跨资产高风险机会雷达｜周报",
-  "one_sentence_conclusion": "感恩节短周技术性反弹：标普6910.39→7297.49（+5.60%，2025-04以来最佳周），VIX 35.89→23.81；11-23黄仁勋复职，NVDA周+19.88%。核心PCE 3.3%、GDP上修4.3%，12月加息几乎完全定价。A股周五政策脉冲，创业板周+10.48%。AI配对官方窗无法核验（still_waiting），黄金AND未满足，已决议命中率0/0。",
-  "regime": "w48_thanksgiving_short_week_ai_bounce_huang_reinstated_spx_plus5_6_vix_23_8_nvda_plus19_9_pce_core_3_3_gdp_4_3_dec_hike_priced_china_friday_policy_put_chinext_plus10_5_gold_plus4_4_ai_window_untestable_worth_taking_risk_false",
+  "one_sentence_conclusion": "周一至周四修复、周五被打回：标普7297.49→7297.07（−0.01%），纳指综指+0.24%；周五非农−6000、OpenAI收入主张、NVDA 10-Q延迟（NVDA周−7.76%，MSFT周−8.69%）。美债10Y官方4.94%→5.08%（12-03），实际利率2.95%，黄金COMEX 12月结算+3.21%至3756.40；比特币约−24%。A股周五放量普跌，创业板周−3.68%。AI配对官方窗首次可核验：12-02放行后次日反向并归档；原油冲击卡、A股中小盘修复卡失效。命中率1/3（命中≠盈利）。下周12-10 03:00 FOMC、21:30 CPI。",
+  "regime": "w49_ai_governance_and_earnings_doubt_nfp_minus6k_spx_flat_nasdaq_plus0_2_friday_selloff_nvda_10q_delay_msft_minus8_7_ust10y_5_08_real_2_95_gold_plus3_2_btc_minus24_china_smallcap_reversal_chinext_minus3_7_fomc_dec9_hike_priced_worth_taking_risk_false",
   "worth_taking_risk": false,
   "wechat_escalate": false,
   "explicit_opportunity_flagged": false,
-  "opportunity_gate_note": "短周反弹幅度大，但没有任何候选同时满足 abnormality≥70 + 跨资产确认 + 清晰失效条件；正文未写「机会」。",
+  "opportunity_gate_note": "本周最高分候选为12-02按需批次原油冲击观察卡68分（<70），且已于12-03失效；无候选同时满足abnormality≥70+跨资产确认+清晰失效条件；正文未写「机会」。",
   "prompt_version": "weekly_v1",
-  "top_opportunity": "AI-CASHFLOW-VS-CAPEX-BETA-20261028",
-  "top_opportunity_note": "沿用唯一未归档的旧编号作为观察首位；官方30分钟窗本周无法核验，非可执行。",
+  "top_opportunity": null,
+  "top_opportunity_note": "无。唯一有编号候选AI-CASHFLOW-VS-CAPEX-BETA-20261028本周触发后反向并永久归档；下周B清单均为未编号条件观察。",
   "hit_rate": {
-    "definition": "among_active_Top5_with_testable_trigger_this_week",
+    "definition": "among_active_Top5_and_on_demand_cards_with_testable_trigger_this_week",
     "sample_trading_days_archived": 0,
-    "coverage_note": "No morning/evening archives and no new on-demand batch in W48 (on-demand mode since 2026-11-13). Candidate set = W47 action list. Official AI 30-minute window untestable (no 10:00 ET 5-minute bars). Daily closes not written back as trigger.",
-    "active_top5_count": 1,
-    "testable_count": 0,
-    "triggered": 0,
-    "invalidated": 0,
-    "still_waiting": 1,
-    "triggered_rate_among_resolved": null,
-    "resolved_count": 0,
-    "formula": "triggered / (triggered + invalidated) among Top5 that faced a testable gate this week; waiting excluded from resolved rate; 0/0 = not applicable",
-    "resolved_ids": [],
-    "waiting_ids": [
+    "on_demand_batches_this_week": 1,
+    "coverage_note": "No morning/evening archives in W49 (on-demand mode since 2026-11-13). One on-demand batch 20261202T211359+0800_f27566529a32b54be5080408b9b980e8 (cutoff 2026-12-02 21:00 BJT). Candidate set = W48 action list B + on-demand opportunity board/observation cards with explicit core/abandon conditions. Official AI 30-minute window testable for the first time via Sina US 5-minute bars (ET).",
+    "active_top5_count": 3,
+    "testable_count": 3,
+    "triggered": 1,
+    "invalidated": 2,
+    "still_waiting": 0,
+    "triggered_rate_among_resolved": 0.3333,
+    "resolved_count": 3,
+    "formula": "triggered / (triggered + invalidated) among candidates that faced a testable gate this week; waiting excluded; hit = gate met, not profit",
+    "resolved_ids": [
+      "AI-CASHFLOW-VS-CAPEX-BETA-20261028",
+      "ONDEMAND-20261202-CRUDE-SHOCK-GIVEBACK-CARD (unnumbered)",
+      "ONDEMAND-20261202-CN-SMALLCAP-REPAIR-CHECK (unnumbered)"
+    ],
+    "triggered_ids": [
       "AI-CASHFLOW-VS-CAPEX-BETA-20261028"
     ],
+    "invalidated_ids": [
+      "ONDEMAND-20261202-CRUDE-SHOCK-GIVEBACK-CARD (unnumbered)",
+      "ONDEMAND-20261202-CN-SMALLCAP-REPAIR-CHECK (unnumbered)"
+    ],
+    "waiting_ids": [],
     "excluded_ids": [
       "CN-IDX-IH-LONG-IM-SHORT-20261027",
       "COM-E-SC2612-CONTANGO-REVERSAL-SHORT-20261026",
@@ -54,15 +62,20 @@
       "COM-E-BU2701-STRONG-CURVE-PULLBACK-LONG-20261026",
       "COM-C-BU2701-PULLBACK-LONG-20261022",
       "COM-T-EC2612-TREND-CONTANGO-SHORT-20261028",
-      "GOLD_CONDITIONAL_REPAIR_UNNUMBERED"
+      "GOLD_CONDITIONAL_REPAIR_UNNUMBERED",
+      "ONDEMAND-20261202-LU2702 (62, no gate)",
+      "ONDEMAND-20261202-EC2701 (53, no gate)",
+      "ONDEMAND-20261202-CU2701 (51, no gate)",
+      "ONDEMAND-20261202-JM2701 (45, no gate)"
     ],
-    "sensitivity": "Monday cash open already showed GOOGL +7.16% vs MSFT +4.45% vs prior close, opposite the cashflow-leg condition, but the official gate is ~30 minutes after the cash open, not the print at 09:30 ET. Not adopted as triggered or invalidated.",
+    "sensitivity": "AI pair: only 12-02 passed (10:00 ET MSFT−GOOGL +1.38pp, prior VIX close 19.26); next day −1.29pp; from 12-02 10:00 ET reference (MSFT 472.64 / GOOGL 294.07) to 12-04 close (450.00 / 285.39) relative −1.84pp. Counting the trigger as a hit overstates framework quality. If on-demand cards were excluded (W48-style Top5-only), W49 would read 1/1.",
     "history": {
       "2026-W44": "0/3",
       "2026-W45": "0/4",
       "2026-W46": "not_archived_failed",
       "2026-W47": "0/5",
-      "2026-W48": "0/0_no_resolved_sample"
+      "2026-W48": "0/0_no_resolved_sample",
+      "2026-W49": "1/3"
     }
   },
   "candidates_outcomes": [
@@ -75,37 +88,69 @@
           40
         ]
       },
-      "trigger": "美股现金开盘后约30分钟：MSFT相对GOOGL呈现现金流腿韧性；W47建议附加（待确认）：VIX收盘<30或连续两个现金日相对占优",
-      "outcome": "still_waiting",
-      "outcome_reason": "official_30min_window_data_missing",
+      "trigger": "美股现金开盘后约30分钟（10:00 ET）：MSFT相对GOOGL呈现现金流腿更抗跌；附加（待确认）VIX收盘<30或连续两个现金日相对占优；非农/FOMC当日不评估",
+      "outcome": "triggered",
+      "outcome_date": "2026-12-02",
+      "outcome_reason": "10:00 ET relative MSFT−GOOGL +1.38pp with prior VIX close 19.26 (<30)",
+      "post_trigger_path": "adverse: 12-03 10:00 ET −1.29pp; 12-02 10:00 ET → 12-04 close relative −1.84pp",
       "evidence": [
-        "Yahoo daily, 13:00 ET Friday cash close: MSFT 484.52→492.85 (+1.72%), GOOGL 265.29→274.96 (+3.65%) week; not a trigger by rule",
-        "Daily close vs prior close: 11-23 MSFT +1.65% vs GOOGL +6.34%; 11-24 +0.74% vs -1.08%; 11-25 -1.25% vs -2.13%; 11-27 +0.60% vs +0.68%",
-        "Monday cash open vs prior close (not a substitute for 10:00 ET): MSFT 506.06 (+4.45%) vs GOOGL 284.28 (+7.16%) — direction opposite the cashflow-leg condition",
-        "VIX daily closes all <30: 26.62 / 26.36 / 28.29 / 26.80 / 23.81 (Yahoo); 11-26 print while US stocks were closed is PARTIAL"
+        "Sina US 5-minute bars (ET), 10:00 bar close vs prior cash close: 11-30 MSFT +0.07% vs GOOGL +2.64% (−2.57pp); 12-01 −1.13% vs +1.51% (−2.64pp); 12-02 −0.59% vs −1.97% (+1.38pp, PASS); 12-03 −1.59% vs −0.30% (−1.29pp); 12-04 NFP day not evaluated (−2.32% vs −1.19%, −1.13pp)",
+        "Cboe VIX closes 21.96 / 19.26 / 18.38 / 18.46 / 21.67 — all <30",
+        "Tencent daily: MSFT 492.85→450.00 (−8.69%), GOOGL 274.96→285.39 (+3.79%) week",
+        "Two consecutive days of relative outperformance never occurred"
       ],
-      "disposition": "keep_observing_not_archived"
+      "disposition": "archive_permanently_no_revival"
     },
     {
       "idea_id": null,
-      "source_run": "W47 action list B (unnumbered)",
-      "name": "黄金修复条件研究（未编号）",
-      "trigger": "现货金收盘守住3500且10Y实际收益率不高于2.77%且标普不再创周内新低；收盘跌破3500即作废",
-      "outcome": "not_triggered_and_condition_not_met",
+      "source_run": "20261202T211359+0800_f27566529a32b54be5080408b9b980e8",
+      "card": "global/commodities 卡1 原油冲击（68分）",
+      "name": "原油跳升后先验证是否被交还",
+      "trigger": "核心：下一场夜盘与海外结算守住跳升大部分且出现可核运输/库存证据；放弃：WTI回吐12-01涨幅一半以上，或SC把当日涨幅大部分吐回",
+      "outcome": "invalidated",
+      "outcome_date": "2026-12-03",
       "evidence": [
-        "Yahoo GC=F Dec: 3515.40 (11-20) → 3668.50 last print 14:44 ET 11-27 (+4.35%); Wed low 3425.20 but close 3535.80 held 3500 on a closing basis",
-        "ADVFN spot Wed low 3426.72, Fri close 3654.115; GoldPrice Fri 3652.33",
-        "US Treasury 10Y real yield: 2.79% (11-23), 2.79% (11-24), 2.73% (11-25), 2.79% (11-27) — rate leg failed vs 2.77% cap on Mon/Tue/Fri official prints",
-        "SPX week low close 7182.78 (11-25) above 11-20 close 6910.39 and 11-20 session low 6882.66 — equity leg passed",
-        "AND never simultaneously satisfied; excluded from Top5 denominator"
-      ]
+        "WTI Jan 12-01 settle 86.41 (+4.01 from 82.40; Newsquawk/DTN) → half-giveback line 84.405",
+        "WTI settles 12-02 87.44, 12-03 84.36 (below line), 12-04 83.15 (CNBC/Rigzone/World Oil Monitor)",
+        "SC2701 settle 596.8→618.7 (12-02)→622.9→606.0 (12-04; ~58% of 12-02 gain given back; Sina settle field)",
+        "EIA crude inventories rose, refinery utilization ~98% (CNBC/PFL claims) — opposite of required supply evidence"
+      ],
+      "disposition": "card_expired_parameters_not_reused"
     },
     {
-      "idea_id": "COM-M-CU2612-HVC-STRIKE-WATCH-20261025",
-      "name": "沪铜2612高行权观察（已归档）",
+      "idea_id": null,
+      "source_run": "20261202T211359+0800_f27566529a32b54be5080408b9b980e8",
+      "card": "china_equity 验证规则 / global机会榜 A股中小盘修复（60分）",
+      "name": "A股中小盘修复能否延续",
+      "trigger": "12-03收盘：中证1000不再强于沪深300且上涨家数<50%→降级；广度过半+中证1000领先+近月持仓转增→上修",
+      "outcome": "invalidated",
+      "outcome_date": "2026-12-04",
+      "evidence": [
+        "12-03 CSI1000 +0.54% vs CSI300 −0.40% (Tencent) — maintained; breadth first-hand not fetched",
+        "IM2612 OI 284070→264945 on 12-03 up day (Sina) — upgrade leg failed",
+        "12-04 CSI1000 −3.89% vs CSI300 −1.33%; turnover ~2.02tn CNY, >5000 decliners (Sina Finance/cngold close stories, media)"
+      ],
+      "disposition": "card_expired"
+    },
+    {
+      "idea_id": null,
+      "source_run": "W48 action list B (unnumbered)",
+      "name": "黄金修复条件研究（未编号）",
+      "trigger": "GC/现货收盘守住3500且10Y实际收益率不高于2.79%；跌破3500或实际利率高于2.79%则不讨论",
+      "outcome": "condition_met_11_30_only_then_void",
+      "evidence": [
+        "US Treasury 10Y real: 2.78 (11-30, AND met), 2.88, 2.91, 2.95 (12-03); 12-04 not published at cutoff",
+        "COMEX Dec gold settle 3639.60→3756.40 (+3.21%, Morningstar/DJ Data Talk); never below 3500",
+        "Excluded from denominator (unnumbered, W47 rule)"
+      ],
+      "disposition": "rebuild_condition_suggested_not_applied"
+    },
+    {
+      "idea_id": "COM-T-EC2612-TREND-CONTANGO-SHORT-20261028 et al.",
+      "name": "已归档商品/风格编号",
       "outcome": "retired_no_revival",
       "evidence": [
-        "Eastmoney daily close (not official settle): CU2612 95010→95980 (+1.02%); Wed 90550, Thu low 89450; still ~12.4% below 109600"
+        "EC2612 settle 2786→2885 (+3.55%), CU2701 settle 91820→93110 (+1.40%) — monitoring only (Sina)"
       ]
     }
   ],
@@ -113,319 +158,386 @@
     {
       "asset": "US_equities",
       "week_change_pct": {
-        "SPX": 5.6,
-        "NDX": 6.78,
-        "NASDAQ_COMP": 6.68,
-        "DJIA": 5.46,
-        "RUT": 6.53,
-        "SOX": 9.25
+        "SPX": -0.01,
+        "NDX": 0.63,
+        "NASDAQ_COMP": 0.24,
+        "DJIA": -0.03,
+        "RUT": 0.8,
+        "SOX": 1.91
       },
       "friday_close": {
-        "SPX": 7297.49,
-        "NDX": 26726.39,
-        "NASDAQ_COMP": 24129.5,
-        "DJIA": 50774.94,
-        "RUT": 2750.3,
-        "SOX": 9186.71
+        "SPX": 7297.07,
+        "NDX": 26895.39,
+        "NASDAQ_COMP": 24186.78,
+        "DJIA": 50760.79,
+        "RUT": 2772.9,
+        "SOX": 9362.48
       },
       "friday_change_pct": {
-        "SPX": 1.6,
-        "NDX": 2.61,
-        "NASDAQ_COMP": 2.31,
-        "DJIA": null,
-        "SOX": 4.69
+        "SPX": -1.47,
+        "NDX": -2.59,
+        "NASDAQ_COMP": -2.37,
+        "DJIA": -0.77,
+        "RUT": -0.21,
+        "SOX": -6.4
       },
       "daily_close_SPX": {
-        "2026-11-23": 7237.17,
-        "2026-11-24": 7201.09,
-        "2026-11-25": 7182.78,
-        "2026-11-26": null,
-        "2026-11-27": 7297.49
+        "2026-11-30": 7344.73,
+        "2026-12-01": 7404.2,
+        "2026-12-02": 7401.26,
+        "2026-12-03": 7405.98,
+        "2026-12-04": 7297.07
       },
       "VIX": {
-        "2026-11-20": 35.89,
-        "2026-11-23": 26.62,
-        "2026-11-24": 26.36,
-        "2026-11-25": 28.29,
-        "2026-11-26_yahoo_print_us_stocks_closed": 26.8,
-        "2026-11-27": 23.81
+        "2026-11-27": 23.81,
+        "2026-11-30": 21.96,
+        "2026-12-01": 19.26,
+        "2026-12-02": 18.38,
+        "2026-12-03": 18.46,
+        "2026-12-04": 21.67
       },
       "single_names_week_pct": {
-        "NVDA": 19.88,
-        "MSFT": 1.72,
-        "GOOGL": 3.65
+        "NVDA": -7.76,
+        "MSFT": -8.69,
+        "GOOGL": 3.79,
+        "AVGO": 1.55,
+        "AAPL": -3.53,
+        "AMZN": 0.16,
+        "META": -0.52,
+        "TSLA": 2.66
       },
-      "single_names_close_2026_11_27": {
-        "NVDA": 150.49,
-        "MSFT": 492.85,
-        "GOOGL": 274.96
+      "single_names_close_2026_12_04": {
+        "NVDA": 138.81,
+        "MSFT": 450.0,
+        "GOOGL": 285.39,
+        "AVGO": 317.18,
+        "AAPL": 345.87,
+        "AMZN": 254.52,
+        "META": 625.7,
+        "TSLA": 410.65
       },
-      "NVDA_week_path": {
-        "2026-11-23": 165.05,
-        "2026-11-24": 155.38,
-        "2026-11-25": 149.3,
-        "2026-11-27": 150.49,
-        "monday_high": 171.5
-      },
-      "source": "Yahoo Finance historical tables (fetched 2026-11-29 ~20:30-20:40 BJT); T. Rowe Price 2026-11-27 (Reuters/Yahoo/Bloomberg, NASDAQ/DJIA/RUT); AP 2026-11-27 close story",
-      "coverage": "OK (VIX 11-26 print PARTIAL; MU/AMD Friday moves are Reuters claims)"
+      "source": "Tencent Securities daily kline (fetched 2026-12-06 ~20:30 BJT); Cboe VIX_History.csv; Yahoo ^SOX; AP 2026-12-04 16:18 ET (RUT week); Market Edge (SOX Fri −6.40%)",
+      "coverage": "OK"
     },
     {
       "asset": "China_HK_equities",
       "week_change_pct": {
-        "SSE_Composite": 2.06,
-        "CSI300": 2.74,
-        "SSE50": 1.75,
-        "CSI500": 5.12,
-        "CSI1000": 5.92,
-        "ChiNext": 10.48,
-        "STAR50": 9.35,
-        "HSI": 1.27,
-        "HSCEI": 1.19,
-        "HSTECH": 3.61
+        "SSE": 0.34,
+        "CSI300": -1.41,
+        "SSE50": -0.42,
+        "CSI500": 1.61,
+        "CSI1000": 1.46,
+        "ChiNext": -3.68,
+        "STAR50": 1.1,
+        "HSI": -1.86,
+        "HSCEI": -2.42,
+        "HSTECH": -4.64
       },
       "friday_close": {
-        "SSE_Composite": 3606.49,
-        "CSI300": 4063.06,
-        "SSE50": 2834.68,
-        "CSI500": 6313.63,
-        "CSI1000": 5982.91,
-        "ChiNext": 2443.96,
-        "STAR50": 1346.25,
-        "HSI": 22694.77,
-        "HSCEI": 7644.18,
-        "HSTECH": 3637.88
+        "SSE": 3618.69,
+        "CSI300": 4005.79,
+        "SSE50": 2822.7,
+        "CSI500": 6415.04,
+        "CSI1000": 6070.0,
+        "ChiNext": 2354.09,
+        "STAR50": 1361.08,
+        "HSI": 22272.52,
+        "HSCEI": 7459.12,
+        "HSTECH": 3469.14
       },
       "friday_change_pct": {
-        "SSE_Composite": 3.73,
-        "CSI300": 4.17,
-        "SSE50": 2.94,
-        "CSI500": 7.68,
-        "CSI1000": 8.15,
-        "ChiNext": 11.61,
-        "STAR50": 15.07,
-        "HSI": 2.11,
-        "HSCEI": 2.01,
-        "HSTECH": 6.45
+        "SSE": -1.24,
+        "CSI300": -1.33,
+        "CSI1000": -3.89,
+        "ChiNext": -4.48,
+        "STAR50": -1.6,
+        "HSI": -1.17,
+        "HSTECH": -1.38
       },
-      "notes": "HSTECH weekly % uses last Friday RTHK/Xinhua level 3511 as base (W47 weekly change was missing). Style reversed vs W47: ChiNext/STAR50/CSI1000 outperformed SSE50. Mid-week lows then Friday State Council-related bounce (T. Rowe).",
-      "source": "Eastmoney daily K (A-share indices); Xinhua 2026-11-27 18:03 HKT (HSI/HSCEI/HSTECH Friday); T. Rowe Price (FactSet) CSI300 +2.74% / SSE +2.06% / HSI +1.27%",
-      "coverage": "PARTIAL_COVERAGE (HSTECH week % base is last Friday level; index futures missing)"
+      "turnover_2026_12_04_cny_tn": 2.02,
+      "turnover_note": "media (Sina Finance 12-04), PARTIAL",
+      "index_futures_close": {
+        "IF2612": [
+          4075.0,
+          3968.8
+        ],
+        "IM2612": [
+          5959.0,
+          6026.2
+        ],
+        "IC2612": [
+          6325.2,
+          6358.0
+        ],
+        "IH2612": [
+          2836.4,
+          2799.4
+        ]
+      },
+      "source": "Tencent daily kline (A-share/HK indices); Sina inner futures daily kline (CFFEX settle field 0, closes only); Sina/Jiemian/cngold 12-04 close stories",
+      "coverage": "Indices OK; flows/breadth PARTIAL"
     },
     {
-      "asset": "Japan",
+      "asset": "Japan_Europe",
       "week_change_pct": {
-        "N225": 4.03
+        "N225": 2.1,
+        "SX5E": 1.84
       },
       "friday_close": {
-        "N225": null
+        "N225": 59944.73,
+        "SX5E": 6201.54
       },
-      "source": "T. Rowe Price 2026-11-27 (local currency); close level not in first-hand table",
-      "coverage": "PARTIAL_COVERAGE"
+      "friday_change_pct": {
+        "N225": -2.7
+      },
+      "source": "Yahoo chart; News On Japan 12-04",
+      "coverage": "OK"
     },
     {
       "asset": "Rates",
       "UST_par_yield": {
-        "2026-11-20": {
-          "3M": 4.32,
-          "2Y": 4.63,
-          "10Y": 4.92,
-          "30Y": 5.31
-        },
-        "2026-11-23": {
-          "3M": 4.37,
-          "2Y": 4.63,
-          "10Y": 4.92,
-          "30Y": 5.29
-        },
-        "2026-11-24": {
-          "3M": 4.36,
-          "2Y": 4.63,
-          "10Y": 4.91,
-          "30Y": 5.3
-        },
-        "2026-11-25": {
-          "3M": 4.34,
-          "2Y": 4.61,
-          "10Y": 4.85,
-          "30Y": 5.24
-        },
         "2026-11-27": {
           "3M": 4.35,
           "2Y": 4.69,
           "10Y": 4.94,
           "30Y": 5.33
-        }
+        },
+        "2026-11-30": {
+          "3M": 4.32,
+          "2Y": 4.74,
+          "10Y": 4.93,
+          "30Y": 5.31
+        },
+        "2026-12-01": {
+          "3M": 4.32,
+          "2Y": 4.84,
+          "10Y": 5.06,
+          "30Y": 5.41
+        },
+        "2026-12-02": {
+          "3M": 4.33,
+          "2Y": 4.86,
+          "10Y": 5.07,
+          "30Y": 5.42
+        },
+        "2026-12-03": {
+          "3M": 4.34,
+          "2Y": 4.86,
+          "10Y": 5.08,
+          "30Y": 5.42
+        },
+        "2026-12-04": null
       },
-      "UST_change_bp": {
-        "2Y": 6,
-        "10Y": 2,
-        "30Y": 2,
-        "3M": 3
+      "UST_change_bp_11_27_to_12_03": {
+        "2Y": 17,
+        "10Y": 14,
+        "30Y": 9,
+        "3M": -1
       },
       "UST_2s10s_bp": {
-        "2026-11-20": 29,
-        "2026-11-27": 25
+        "2026-11-27": 25,
+        "2026-12-03": 22
+      },
+      "UST_10Y_2026_12_04_media": {
+        "10Y": 5.02,
+        "5Y": 4.86,
+        "30Y": 5.38,
+        "3M": 4.22,
+        "source": "Globicus / Market Edge (not official)"
       },
       "UST_10Y_real": {
-        "2026-11-20": 2.77,
-        "2026-11-23": 2.79,
-        "2026-11-24": 2.79,
-        "2026-11-25": 2.73,
-        "2026-11-27": 2.79
+        "2026-11-27": 2.79,
+        "2026-11-30": 2.78,
+        "2026-12-01": 2.88,
+        "2026-12-02": 2.91,
+        "2026-12-03": 2.95,
+        "2026-12-04": null
       },
       "CGB_10Y": null,
+      "T2703_close": [
+        109.915,
+        110.215
+      ],
       "policy": {
-        "PCE_Oct": {
-          "headline_yoy": 3.8,
-          "core_yoy": 3.3,
-          "headline_mom_trowe": 0.3,
-          "core_mom_trowe": 0.3,
-          "core_yoy_vs_forecast_ppt": 0.1
-        },
-        "GDP_Q3_second_est_annualized": 4.3,
-        "GDP_Q3_advance": 3.4,
-        "personal_income_oct": 0.7,
-        "personal_spending_oct": 0.3,
-        "saving_rate_pct": 4.1,
-        "initial_claims": 189000,
-        "conference_board_confidence": 103.3,
-        "CME_FedWatch_Dec_25bp": "fully_priced_per_CNBC_claim",
-        "FOMC_next": "2026-12-08..09"
+        "NFP_Nov": -6000,
+        "NFP_consensus": 90000,
+        "revisions_2m": -78000,
+        "unemployment_rate": 4.0,
+        "AHE_mom": 0.2,
+        "AHE_yoy": 3.0,
+        "ISM_mfg": 55.4,
+        "ISM_mfg_prices": 70.2,
+        "ISM_services": 55.8,
+        "ISM_services_employment": 48.9,
+        "FedWatch_Dec_25bp_hike": ">94% (CNBC claim)",
+        "FFR_current": "3.75-4.00",
+        "FOMC_next": "2026-12-08..09 (decision 2026-12-10 03:00 BJT)"
       },
-      "source": "US Treasury Daily Par & Real Yield Curve CSV; CNBC PCE 2026-11-25 and yields 2026-11-25/27; T. Rowe Price; BEA via those reports",
-      "coverage": "OK (CGB missing; FedWatch exact probability not first-hand CME)"
+      "source": "US Treasury Daily Par & Real Yield CSV (latest 12-03 at cutoff); BLS Employment Situation 2026-12-04; Newsquawk ISM summaries; CNBC 12-04",
+      "coverage": "12-04 official curve missing → PARTIAL"
     },
     {
       "asset": "FX",
-      "DXY": {
-        "2026-11-20": 103.81,
-        "2026-11-23": 104.32,
-        "2026-11-25": 103.67,
-        "2026-11-27": 104.01,
-        "week_pct": 0.19,
-        "week_high": 104.53,
-        "week_high_date": "2026-11-23"
-      },
-      "USD_CNH": {
-        "2026-11-20": 6.6737,
-        "2026-11-27": 6.6542,
-        "week_pct": -0.29,
-        "note": "11-20 close carried from W47/Yahoo; Yahoo history table this week only returned the 11-27 row"
-      },
-      "source": "Yahoo DX-Y.NYB; Yahoo USDCNH=X Friday close 21:59 GMT",
-      "coverage": "PARTIAL_COVERAGE (no official CNH fixing; CNH week-start is cross-reference)"
+      "DXY": [
+        104.04,
+        104.95
+      ],
+      "DXY_week_pct": 0.87,
+      "DXY_week_high": 105.31,
+      "USDCNH": [
+        6.6551,
+        6.665
+      ],
+      "USDCNH_week_pct": 0.15,
+      "USDCNH_range": [
+        6.65,
+        6.6738
+      ],
+      "USDCNY": [
+        6.6541,
+        6.665
+      ],
+      "USDJPY": [
+        159.55,
+        160.7
+      ],
+      "EURUSD": [
+        1.0934,
+        1.0826
+      ],
+      "source": "Sina forex daily kline (DINIW, fx_susdcnh, fx_susdcny, fx_susdjpy, fx_seurusd); Yahoo CNH=X 12-04 6.665 cross-check; Globicus DXY 104.94",
+      "coverage": "OK; no PBoC fixing → CNH PARTIAL"
     },
     {
       "asset": "Gold_Silver",
-      "COMEX_gold_fut": {
-        "2026-11-20": 3515.4,
-        "2026-11-23": 3651.4,
-        "2026-11-24": 3561.9,
-        "2026-11-25": 3535.8,
-        "2026-11-27": 3668.5,
-        "week_pct": 4.35,
-        "wed_low": 3425.2,
-        "note": "Yahoo last print 14:44 ET 11-27, not confirmed CME official settle"
+      "COMEX_GC_Dec_settle": [
+        3639.6,
+        3756.4
+      ],
+      "GC_week_pct": 3.21,
+      "Sina_GC_continuous_close_12_04": 3820.0,
+      "spot_kitco": {
+        "week_open": 3653.71,
+        "week_low": 3570.58,
+        "fri_late": 3794.89
       },
-      "spot_cross_checks": {
-        "GoldPrice_11-27": 3652.33,
-        "ADVFN_11-27": 3654.115,
-        "ADVFN_wed_low": 3426.72
-      },
-      "AU2612_close": {
-        "2026-11-20": 766.48,
-        "2026-11-27": 783.78,
-        "week_pct": 2.26,
-        "thu_low": 735.88,
-        "note": "Eastmoney close, not official settle; W47 used Sina settle 778.06"
-      },
-      "silver": null,
-      "source": "Yahoo GC=F; Eastmoney AU2612; GoldPrice/ADVFN cross-checks",
-      "coverage": "PARTIAL_COVERAGE (GC settle officiality unverified; silver missing)"
+      "AU2702_settle": [
+        775.18,
+        802.34
+      ],
+      "AU2702_week_pct": 3.5,
+      "SI_Dec_settle_12_04": 45.683,
+      "SI_sina_continuous": [
+        43.98,
+        46.495
+      ],
+      "source": "Morningstar/Dow Jones Data Talk 2026-12-04 13:55 ET; Sina global/inner futures; Kitco 2026-12-04; The Vault Report (CME delivery)",
+      "coverage": "GC settle OK; silver PARTIAL"
     },
     {
       "asset": "Crude",
-      "WTI": {
-        "friday_settle_cnbc": 83.08,
-        "week_pct_cnbc": -0.9,
-        "friday_change_vs_wed_cnbc": -0.7,
-        "yahoo_CL_F_jan_11-20": 83.98,
-        "yahoo_CL_F_jan_11-27": 83.08,
-        "yahoo_jan_week_pct": -1.07,
-        "note": "W47 Yahoo 83.41 is not comparable after front-month roll"
+      "WTI_Jan_settle": {
+        "2026-11-27": 83.08,
+        "2026-11-30": 82.51,
+        "2026-12-01": 86.41,
+        "2026-12-02": 87.44,
+        "2026-12-03": 84.36,
+        "2026-12-04": 83.15
       },
-      "Brent": {
-        "friday_settle_cnbc": 95.44,
-        "friday_change_cnbc": -1.2,
-        "week_pct_cnbc": 3.0,
-        "note": "CNBC: about +3%, first weekly gain in November"
-      },
-      "SC2701": null,
-      "source": "CNBC 2026-11-27/28 oil story; Yahoo CL=F path as cross-check only",
-      "coverage": "PARTIAL_COVERAGE (SC missing; Yahoo contract rolled)"
+      "WTI_week_pct": 0.08,
+      "WTI_week_pct_CNBC_claim": 0.2,
+      "Brent_Feb_settle": [
+        90.84,
+        91.63
+      ],
+      "Brent_week_pct": 0.87,
+      "Brent_week_conflict": "CNBC text says Brent fell ~4% on the week; Dow Jones settlement math +0.87% adopted",
+      "SC2701_settle": [
+        597.9,
+        606.0
+      ],
+      "LU2702_settle": [
+        4581,
+        4705
+      ],
+      "source": "CNBC 2026-12-04; Rigzone/Bloomberg; Morningstar/DJ Data Talk; World Oil Monitor (12-01 lists 86.33 vs Newsquawk/DTN 86.41); Sina inner futures settle field",
+      "coverage": "OK (source conflict noted)"
     },
     {
       "asset": "Industrial_metals",
-      "COMEX_copper_dec_settle": {
-        "friday_or_week": 5.517,
-        "week_pct": 0.58,
-        "source": "Morningstar / Dow Jones Data Talk 2026-11-27 19:00"
+      "COMEX_HG_Dec_settle": [
+        5.517,
+        5.578
+      ],
+      "HG_week_pct": 1.11,
+      "HG_Mar_12_04": 5.6555,
+      "CU2701_settle": [
+        91820,
+        93110
+      ],
+      "CU2701_close_12_04": 91540,
+      "AL2701_settle": [
+        21305,
+        21020
+      ],
+      "LME": null,
+      "source": "Morningstar/DJ Data Talk; AP copper futures table 12-04; Sina inner futures",
+      "coverage": "PARTIAL (LME missing)"
+    },
+    {
+      "asset": "Crypto",
+      "BTC_kraken_utc_close": {
+        "2026-11-27": 59863.7,
+        "2026-12-04": 45432.7,
+        "2026-12-05": 43027.7,
+        "2026-12-06_intraday": 46164.7
       },
-      "CU2612_close": {
-        "2026-11-20": 95010,
-        "2026-11-25": 90550,
-        "2026-11-27": 95980,
-        "week_pct": 1.02,
-        "thu_low": 89450
-      },
-      "AL2701_close": {
-        "2026-11-20": 21535,
-        "2026-11-25": 20600,
-        "2026-11-27": 21510,
-        "week_pct": -0.12
-      },
-      "CU2701_curve": null,
-      "LME_copper": null,
-      "source": "Morningstar Data Talk; Eastmoney CU2612/AL2701 closes (not official settles)",
-      "coverage": "PARTIAL_COVERAGE (LME and official SHFE settle/curve missing; Yahoo HG=F rolled to Mar and not used for week %)"
+      "BTC_week_pct": -24.1,
+      "source": "Kraken public OHLC XBT/USD daily (UTC); Market Edge 12-04",
+      "coverage": "single venue, PARTIAL"
     },
     {
       "asset": "China_commodities_other",
-      "note": "MA2701, PX2701, EC2612/2701, BU2701, SC2701, index futures: data missing this week (Sina API returned null; no substitute invented)",
-      "coverage": "DATA_MISSING"
+      "EC2612_settle": [
+        2786,
+        2885
+      ],
+      "note": "archived ids monitoring only; MA/PX/BU not fetched",
+      "coverage": "PARTIAL"
     }
   ],
   "events": [
-    "2026-11-23: NVIDIA board unanimously reinstated Jensen Huang as President, CEO and director, effective immediately; board cited discussions with Huang and input from senior US government officials and said the reinstatement poses no national security risk; independent-director investigation continues; new National Security and Export Control Committee and planned CCO hire; Colette Kress remains CFO (NVIDIA Newsroom; SEC 8-K)",
-    "2026-11-25: Oct PCE 3.8% y/y (in line), core PCE 3.3% y/y (0.1ppt above forecast; Sep 3.1%); Q3 GDP second estimate 4.3% annualized vs 3.4% advance; income +0.7%, spending +0.3%, saving rate 4.1%; claims 189k (BEA/CNBC; T. Rowe mom details)",
-    "2026-11-27: China State Council meeting chaired by Premier Li Qiang called for stronger capital-market stabilization measures including a greater role for state-backed investors / Central Huijin; no specific new funding commitment in T. Rowe account",
-    "USTR Section 301 findings and proposed tariffs of up to 20% on most Chinese goods not excluded, plus other partners; public consultation, not in effect (T. Rowe claim)",
-    "CNBC: December 25bp hike almost fully priced; NFP next Friday, FactSet consensus ~90k and UE 4.1% (claim)",
-    "Hormuz tanker attacks and Houthi strikes on Saudi energy infrastructure cited by CNBC as oil-supply concern; OPEC+ ministerial 11-29, sources say Q1 2027 targets may be unchanged"
+    "2026-12-04 08:30 ET: BLS November payrolls −6,000 (consensus ~+90k), Sep/Oct revised −78k, unemployment 4.0%, AHE +0.2% m/m, 3.0% y/y (BLS; Reuters)",
+    "2026-12-04: NVIDIA said it cannot file its 10-Q on time (first since 2006), disclosed material weakness in ICFR, board investigation since 11-08 expanded (Puri/Super Micro, export-control review); filing expected by Wednesday (CNBC citing filing)",
+    "2026-12-03: Jensen Huang testified at Senate Banking Committee (CNBC/Getty caption)",
+    "2026-12-04: WSJ reported OpenAI falling short of revenue goals (claim, via AP/Market Edge/CNBC); MSFT worst week since Mar 2020 (−8.7%)",
+    "2026-11-30 09:30 BJT: NBS November manufacturing PMI 49.4 (+0.1)",
+    "2026-12-01: ISM manufacturing 55.4, prices 70.2; 2026-12-03: ISM services 55.8, employment 48.9 (Newsquawk)",
+    "2026-12-01: WTI +4.01 to 86.41 on Gulf/Iran threats; given back by 12-03 as EIA inventories rose (CNBC/DTN)",
+    "2026-12-04: A-shares broad high-volume selloff; ChiNext −4.48%; PBoC 800bn CNY outright reverse repo (media claim, PBoC notice not opened)"
   ],
-  "claims_vs_facts_note": "Facts: official Treasury yields; Yahoo/Eastmoney vendor prints labeled as such; NVIDIA official press release; BEA figures as reported by CNBC/T. Rowe; Xinhua HK closes; Morningstar copper settle. Claims: FedWatch exact odds, tariff proposal details, OPEC+ outcome, margin-requirement effective date, MU/AMD single-name Friday moves, Hormuz operational impact. Inferences: bounce is a repair of the W47 liquidation, not a confirmed regime reversal.",
+  "claims_vs_facts_note": "Facts: BLS payrolls; NBS PMI; US Treasury curves through 12-03; Cboe VIX; Dow Jones Data Talk settlements; NVIDIA filing as reported by CNBC; Fed FOMC calendar; vendor prints (Tencent/Sina/Yahoo/Kraken) labeled as secondary. Claims: FedWatch odds, Reuters poll, OpenAI revenue shortfall, MSFT driver attribution, PBoC 800bn repo, Politburo/CEWC timing, BoJ hike odds, CPI/China consensus, Macquarie surplus forecast. Inferences: AI complex shifted from governance-shock repair to earnings/governance doubt; gold demand acting as tail hedge rather than real-rate trade.",
   "framework_review": {
     "archive_permanently_no_revival": [
       {
         "idea_id": "CN-IDX-IH-LONG-IM-SHORT-20261027",
-        "reason": "W44起归档；本周不因成长股反弹复活"
+        "reason": "W44起归档；本周A股风格反转不复活"
       },
       {
         "idea_id": "COM-E-SC2612-CONTANGO-REVERSAL-SHORT-20261026",
-        "reason": "W44起退役"
+        "reason": "W44起退役；SC2701本周结算+1.35%仅作监测"
       },
       {
         "idea_id": "COM-M-CU2612-HVC-STRIKE-WATCH-20261025",
-        "reason": "W47归档；沪铜2612收盘95980仍距109600约-12%，反弹与旧AND无关"
+        "reason": "W47归档；CU2701结算93110，与旧109600 AND无关"
       },
       {
         "idea_id": "COM-M-MA701-OIL-CHEMICAL-GAP-RETENTION-20261024",
-        "reason": "W47归档；本周无官方结算，不复活"
+        "reason": "W47归档"
       },
       {
         "idea_id": "COM-C-MA2701-AND-PX-RECLAIM-20261024",
-        "reason": "W47归档；本周无官方结算，不复活"
+        "reason": "W47归档"
       },
       {
         "idea_id": "COM-E-BU2701-STRONG-CURVE-PULLBACK-LONG-20261026",
@@ -437,403 +549,491 @@
       },
       {
         "idea_id": "COM-T-EC2612-TREND-CONTANGO-SHORT-20261028",
-        "reason": "W47归档；本周无EC官方结算，不复活"
+        "reason": "W47归档；EC2612结算+3.55%仅作监测，不复活"
+      },
+      {
+        "idea_id": "AI-CASHFLOW-VS-CAPEX-BETA-20261028",
+        "reason": "W49新增：官方窗首次可核验，五个现金日中仅12-02放行且次日反向；W48/W49全周相对方向均与假设相反；驱动转为OpenAI敞口/个别事件，非现金流vs资本开支因子"
       }
     ],
+    "expired_on_demand_cards": [
+      "12-02 原油冲击观察卡（WTI半程线84.405，12-03失效）",
+      "12-02 A股中小盘修复验证（12-04降级条件成立）"
+    ],
     "keep_observing": [
-      "AI-CASHFLOW-VS-CAPEX-BETA-20261028"
+      "黄金（未编号，条件需重建）",
+      "美国利率路径（10Y 5.0%–5.1%，FOMC/CPI）"
     ],
     "themes_strengthened": [
-      "AI治理/人事冲击可在短周内驱动极大幅度的硬件链修复（NVDA +19.88%，SOX +9.25%），同时留下国会听证与调查尾部",
-      "美国增长+通胀重新变热（GDP 4.3%，核心PCE 3.3%），短端收益率与12月加息定价是主约束",
-      "中国政策托底在周五被重新定价：成长/小盘弹性远大于上证50，与W47极化方向相反（一周风格反转，尚非新框架）"
+      "AI链从人事冲击修复转向盈利兑现+治理/披露双重质疑（NVDA 10-Q延迟与内控缺陷、OpenAI收入主张、SOX周五−6.40%），AI内部分化大于指数方向",
+      "美国就业转弱+通胀仍高+加息几乎确定：非农为负但12月加息概率>94%，10Y仍≥5%",
+      "黄金对实际利率敏感度下降：实际利率+16bp周金价+3.2%，比特币约−24%"
     ],
     "themes_weakened_or_blocked": [
-      "黄金'实际利率≤2.77%'硬顶过窄：本周金价上涨与实际利率小幅走高并行",
-      "商品旧AND（CU 109600、MA/PX）仍远离且缺官方结算，不能因收盘反弹恢复",
-      "把VIX从35降到24解读为波动率制度结束并不成立（周三盘中高34.95，周五提前收盘）"
+      "A股成长/小盘政策脉冲持续性：周五放量普跌，IM近月上涨日减仓、下跌日增仓",
+      "原油海湾冲击溢价三天内回吐，库存上升与2027过剩预测主导",
+      "港股科技周一后四连跌（HSTECH −4.64%），与科创50（+1.10%）背离"
     ],
     "threshold_adjustments_proposed_not_applied": [
-      "AI配对：继续只用开盘+30分钟相对方向；日收盘/全周相对不得回写；建议非农与FOMC当日不评估（待确认，未写入prompt）",
-      "黄金若重建：收盘守住3500且10Y实际利率不高于最近官方打印（本周五2.79%）；旧2.77%硬顶本周已失效；不必急于给idea_id",
-      "中国风格若重建须新idea_id（中证1000/创业板相对上证50+成交额+可核验政策落地），不得沿用IH/IM",
-      "商品门槛仍以引擎/交易所官方结算为准，东方财富收盘只作着色"
+      "按需观察卡凡有核心/放弃条件即纳入周报命中率分母；建议按需批次为每张卡分配短idea_id",
+      "黄金：放弃10Y实际利率硬条件；若重建，COMEX主力结算在FOMC与CPI后守住3700且DXY不高于105.31（观察条件，非idea）",
+      "AI相对价值若重建：须连续两个现金日10:00 ET相对占优且全周方向一致，排除财报/听证/10-Q等公司事件日；新idea_id",
+      "A股风格若重建：中证1000相对沪深300+两市成交≥2万亿且上涨家数过半+IM近月上涨日增仓，政策会议只作催化",
+      "商品门槛仍以引擎/交易所官方结算为准，新浪结算字段只作着色"
     ],
     "evidence_gaps": [
-      "连续第二周无晨报/晚报，亦无新的按需研究，候选无日度跟踪",
-      "AI官方30分钟窗缺少五分钟线",
-      "MA/PX/EC/BU/SC、股指期货、LME、中债10Y、USD/CNH官方定盘、A股资金流、比特币一手历史缺失",
-      "商品/股票/期权引擎本周报未读取",
-      "部分Yahoo连续合约已换月，不能与W47点位直接相减"
+      "仅一次按需批次，候选缺日度跟踪；引擎未直接读取",
+      "美国财政部12-04官方曲线截点时未发布",
+      "中债10Y现券、LME、USD/CNH官方中间价、A股资金流/ETF/两融、全A广度一手缺失",
+      "内盘期货结算为新浪二级字段；CFFEX结算为0仅用收盘",
+      "比特币单一交易所"
     ]
   },
   "next_week_calendar": [
     {
-      "date": "2026-11-29",
-      "event": "Spanish general election; Swiss referendums; OPEC+ ministerial (sources: Q1 2027 targets may be unchanged — outcome unverified at research cutoff)",
-      "source": "Newsquawk Week in Focus 2026-11-27 18:35 UTC; CNBC oil story",
+      "date": "2026-12-07",
+      "event": "China Nov FX reserves; EZ Q3 GDP final & employment; Japan Q3 GDP 2nd prelim; German factory orders; LLY investor day; MDB after close",
+      "source": "Newsquawk Week in Focus 2026-12-04 21:50 UTC; Lundgreen 2026-12-04",
       "affects": [
-        "crude",
+        "cnh",
         "risk_appetite"
       ],
       "verified": true
     },
     {
-      "date": "2026-11-30",
-      "event": "China official Nov PMIs (NBS manufacturing consensus 49.4 vs 49.3 prior — consensus is a claim); Japan IP; German CPI; Canada GDP; Dallas Fed",
-      "source": "Newsquawk",
+      "date": "2026-12-08",
+      "event": "RBA decision (99.6% hold at 4.85% priced); China Nov trade; US Oct trade; EIA STEO; US Treasury buyback 20Y-30Y; LULU/TOL earnings",
+      "source": "Newsquawk; Lundgreen; StockTitan",
+      "affects": [
+        "copper",
+        "cnh",
+        "crude"
+      ],
+      "verified": true
+    },
+    {
+      "date": "2026-12-08 (approx)",
+      "event": "CPC Politburo meeting (customarily early December, sets tone for CEWC); CEWC date not announced",
+      "source": "Jiemian 2026-12-04 preview",
       "affects": [
         "china_style",
-        "commodities",
-        "rates"
-      ],
-      "verified": true
-    },
-    {
-      "date": "2026-11-30..12-03",
-      "event": "NVIDIA GTC Washington (policy/public-sector AI; not earnings)",
-      "source": "Newsquawk",
-      "affects": [
-        "AI-CASHFLOW-VS-CAPEX-BETA-20261028"
-      ],
-      "verified": true
-    },
-    {
-      "date": "2026-12-01",
-      "event": "Global final manufacturing PMIs; EZ flash CPI; US ISM Manufacturing; US JOLTS; Korea CPI/trade",
-      "source": "Newsquawk",
-      "affects": [
-        "rates",
-        "USD",
-        "copper_theme"
-      ],
-      "verified": true
-    },
-    {
-      "date": "2026-12-02",
-      "event": "NBP decision; Australia GDP; EZ unemployment; US ADP; US Treasury buyback 10Y-20Y",
-      "source": "Newsquawk",
-      "affects": [
-        "rates"
-      ],
-      "verified": true
-    },
-    {
-      "date": "2026-12-03",
-      "event": "Global final services PMIs; US ISM Services; factory orders; Jensen Huang testimony before Senate Banking Committee 10:00 ET",
-      "source": "Newsquawk",
-      "affects": [
-        "AI-CASHFLOW-VS-CAPEX-BETA-20261028",
-        "vol"
-      ],
-      "verified": true
-    },
-    {
-      "date": "2026-12-04",
-      "event": "RBI decision; US Nov NFP (CNBC/FactSet claim: ~90k, UE 4.1%); Canada jobs; UoM prelim; Newsquawk: Section 232 polysilicon tariffs take effect (federal-register not opened)",
-      "source": "Newsquawk; CNBC 2026-11-27 yields story",
-      "affects": [
-        "AI-CASHFLOW-VS-CAPEX-BETA-20261028",
-        "rates",
-        "gold_conditional",
-        "USD_CNH"
+        "hk_equities",
+        "copper"
       ],
       "verified": false
     },
     {
-      "date": "2026-12-08..09",
-      "event": "Next FOMC (not next week; decision ~2026-12-10 03:00 BJT). No FOMC statement next week",
-      "source": "federalreserve.gov / Newsquawk",
+      "date": "2026-12-09 09:30 BJT",
+      "event": "China Nov CPI/PPI (prior 0.7%/5.7%; consensus ~0.5%/5.7% claim)",
+      "source": "Newsquawk; Lundgreen",
       "affects": [
-        "rates",
-        "gold_conditional",
-        "USD"
+        "china_rates",
+        "commodities"
       ],
       "verified": true
     },
     {
-      "date": "late Nov-early Dec",
-      "event": "SHFE Dec contracts still near delivery-month roll into 2701/2702",
-      "source": "exchange convention",
+      "date": "2026-12-09",
+      "event": "RBNZ (88% priced +25bp to 3.00%); BoC (exp +25bp to 2.75%, 22:45 BJT); BCB; NVIDIA 10-Q expected by Wednesday",
+      "source": "Newsquawk; CNBC 2026-12-04",
       "affects": [
-        "copper_theme",
-        "gold_conditional"
+        "rates",
+        "ai"
       ],
-      "verified": false
+      "verified": true
     },
     {
-      "date": "2026-11-30..12-04",
-      "event": "Earnings highlights cited by Newsquawk: MRVL, CRM, SNOW (individual times not checked one-by-one)",
-      "source": "Newsquawk weekly earnings estimates headline",
+      "date": "2026-12-10 03:00 BJT",
+      "event": "FOMC decision + SEP (meeting Dec 8-9; 14:00 ET Dec 9), Warsh presser 03:30 BJT; Reuters poll 93/93 expect +25bp to 4.00-4.25%",
+      "source": "Federal Reserve FOMC calendar (Dec 8-9*, SEP); Newsquawk",
       "affects": [
-        "AI-CASHFLOW-VS-CAPEX-BETA-20261028"
+        "all",
+        "ust",
+        "gold",
+        "usd",
+        "ai"
+      ],
+      "verified": true
+    },
+    {
+      "date": "2026-12-10 ~06:00 BJT",
+      "event": "Broadcom (AVGO) and Adobe (ADBE) earnings, 17:00 ET Dec 9",
+      "source": "StockTitan (Confirmed)",
+      "affects": [
+        "ai",
+        "sox"
+      ],
+      "verified": true
+    },
+    {
+      "date": "2026-12-10 21:30 BJT",
+      "event": "US Nov CPI (consensus headline 0.0% m/m, 3.7% y/y; core 0.2% m/m, 2.9% y/y — claim)",
+      "source": "Newsquawk; Yardeni",
+      "affects": [
+        "rates",
+        "gold",
+        "usd"
+      ],
+      "verified": true
+    },
+    {
+      "date": "2026-12-10",
+      "event": "SNB (exp hold 0.00%, 16:30 BJT); CBRT; Ciena pre-market; Costco after close",
+      "source": "Newsquawk; StockTitan",
+      "affects": [
+        "risk_appetite"
+      ],
+      "verified": true
+    },
+    {
+      "date": "2026-12-11",
+      "event": "US government funding deadline; IEA OMR; UK Oct GDP; Fed blackout ends (Barkin/Goolsbee/Waller); China Nov M2/TSF/loans (listed 12-11, PBoC window 10-15th)",
+      "source": "Newsquawk; Yardeni; Lundgreen",
+      "affects": [
+        "rates",
+        "china_equity",
+        "crude"
+      ],
+      "verified": "partial"
+    },
+    {
+      "date": "beyond",
+      "event": "ECB 2026-12-17; BoJ 2026-12-17/18 (media: possible +25bp to 1.5%, claim); Oracle earnings date unconfirmed",
+      "source": "General Assets 2026-11-30; BoJ schedule via 12-02 on-demand; Jiemian",
+      "affects": [
+        "jpy",
+        "eur",
+        "global_duration"
+      ],
+      "verified": "partial"
+    },
+    {
+      "date": "roll",
+      "event": "CFFEX 2612 index futures expire 2026-12-18 (third Friday) → roll next week; SHFE CU/AL/AU 2612 last trade ~12-15; COMEX Dec metals in delivery; NYMEX WTI Jan expiry ~12-17/18",
+      "source": "exchange conventions",
+      "affects": [
+        "index_futures_basis",
+        "copper",
+        "gold",
+        "crude"
       ],
       "verified": false
     }
   ],
   "action_list": {
-    "A": "下周开盘前没有应立即建立的新仓位；不推送微信；本周报只归档研究结论。理由：短周反弹发生在感恩节薄流动性之后，12月加息几乎完全定价，非农与FOMC临近；唯一有编号候选的官方窗本周无法核验，黄金AND未满足；周五A股成长股暴拉附带政策会议，但没有可执行的新idea门槛。",
-    "B": "微软/谷歌配对（AI-CASHFLOW-VS-CAPEX-BETA-20261028）仅在北京时间22:30美股现金开盘后约30分钟、MSFT相对GOOGL仍表现为现金流腿更抗跌时才可讨论；建议附加（待确认）：VIX收盘<30（本周五已是23.81，过滤暂时打开），或连续两个现金日相对占优；周五非农当日以及再下一周FOMC当日不评估。黄金修复条件研究（仍未编号未评分）：仅当GC/现货收盘守住3500且美国10Y实际收益率不高于最近官方打印2.79%时才可讨论；收盘跌破3500或实际利率收盘高于2.79%则不作讨论。这是观察条件修正，不是已批准的新idea_id。",
-    "C": "周一中国官方PMI；ISM与非农对12月加息路径的验证；FOMC（12-08/09）前的点阵/声明预期；黄仁勋周四听证与GTC Washington；USTR 301关税意见征询是否升温；沪铜从周三低点反弹后的官方结算与曲线（新编号前不交易）；创业板/科创50周五暴拉后的成交额能否持续；USD/CNH 6.65附近；DXY 104；VIX能否稳定在30以下；霍尔木兹/OPEC+对Brent的供应溢价；已归档商品的价格仅作风险监测。",
-    "D": "复活任何已归档编号（IH/IM、SC、CU2612行权观察、MA/PX两编号、BU两编号、EC趋势空）；把创业板周五+11.61%、科创50+15.07%当成可执行的新风格框架；在NVDA已周涨约20%之后追买半导体/AI硬件或反向追空；把东方财富/Yahoo行情当作交易所官方结算，或把已换月的连续合约与W47点位相减当成周涨跌；持仓未核实，不声称调整已有仓位。"
+    "A": "下周开盘前没有应立即建立的新仓位；不推送微信；本周报只归档研究结论。理由：唯一有编号候选本周触发后失败并归档；两张按需观察卡均失效；FOMC（12-10 03:00）与次日CPI在同一36小时窗内；无候选abnormality≥70。",
+    "B": "（均为未编号观察）美国利率：仅当FOMC/SEP后10Y官方收盘跌回4.93%下方且12-10核心CPI环比≤0.2%才讨论利率/黄金表达；10Y收盘突破5.17%（BofA技术位，主张）则维持减风险、不讨论加久期。黄金（替代旧实际利率条件，待确认）：COMEX主力结算在FOMC与CPI后守住3700且DXY收盘不高于105.31才可讨论；跌破3700不讨论。A股风格（须新idea_id）：中证1000连续两日强于沪深300+两市成交≥2万亿且上涨家数过半+IM近月上涨日增仓，三腿同日成立；政策会议表述不构成条件。",
+    "C": "英伟达10-Q是否按期提交及内控细节；博通/Adobe财报对AI资本开支叙事的验证；OpenAI收入主张后续一手信息；SOX能否收复10000；中国11月进出口、CPI/PPI、M2/社融；政治局会议定调；USD/CNH 6.65–6.67、USD/JPY 160上方；BoJ 12-18加息预期；Brent 90–92与2027过剩叙事；COMEX铜5.5–5.6与沪铜2701结算；比特币4.5万附近；美国12-11拨款截止；已归档商品价格仅作风险监测。",
+    "D": "复活任何已归档编号（IH/IM、SC、CU2612行权观察、MA/PX两编号、BU两编号、EC趋势空、本周新归档AI-CASHFLOW-VS-CAPEX-BETA-20261028）；FOMC/CPI前抢方向；NVDA 10-Q未落地、SOX周五−6.4%后追买或追空AI硬件；把一日油价跳升当成供应冲击已确认；把政策会议表述当成A股风格条件；把新浪/腾讯/东方财富二级行情当作交易所官方结算或把换月连续合约与上周点位直接相减；持仓未核实，不声称调整已有仓位。"
   },
   "data_gaps": [
-    "No W48 morning/evening archives and no new on-demand batch (on-demand mode since 2026-11-13); last on-demand research remains 2026-11-16",
+    "No W49 morning/evening archives (on-demand mode since 2026-11-13); one on-demand batch only (20261202T211359+0800_f27566529a32b54be5080408b9b980e8)",
     "2026-W46 weekly (due 2026-11-15) failed and was never archived; not backfilled",
-    "Official AI 30-minute window untestable: no 10:00 ET 5-minute bars (Yahoo API blocked from the box)",
-    "China-Commodities-Engine / Options-Engine / Stock-Engine not read for this weekly",
-    "MA/PX/EC/BU/SC and CFFEX index futures data missing (Sina API null; not invented)",
-    "LME copper first-hand close missing; official SHFE settles/curves missing (Eastmoney closes used and labeled)",
-    "USD/CNH official fixing missing; Friday Yahoo close used; 11-20 CNH carried from W47",
-    "CGB 10Y, A-share fund-flow, Bitcoin first-hand history, silver week change, Nikkei Friday close level missing",
-    "Yahoo CL=F and HG=F front-month rolled; not subtracted from W47 points",
-    "VIX 11-26 Yahoo print while US stocks were closed treated as PARTIAL",
-    "GC=F 11-27 is a 14:44 ET last print, not confirmed as official CME settlement",
-    "Section 232 polysilicon tariff effective date not checked on the federal register; earnings times not checked one-by-one"
+    "US Treasury official par/real curve for 2026-12-04 not published at cutoff; Friday yields from Globicus/Market Edge (media)",
+    "Eastmoney push2his blocked (TLS EOF) and Yahoo chart initially rate-limited (429) from the box; Tencent/Sina/Cboe/Kraken used instead",
+    "China-Commodities-Engine / China-Equity-Engine / Options-Engine not read directly for this weekly",
+    "CGB 10Y cash yield, LME copper, USD/CNH PBoC fixing, A-share fund flows/ETF creations/margin, first-hand all-A breadth missing",
+    "SHFE/INE settlements from Sina secondary settle field; CFFEX settle field 0 (closes only); MA/PX/BU not fetched",
+    "Brent weekly % conflicts between CNBC text (~−4%) and Dow Jones settlement math (+0.87%); WTI 12-01 settle 86.41 (Newsquawk/DTN) vs 86.33 (World Oil Monitor)",
+    "Silver weekly change only from secondary sources; Bitcoin from single venue (Kraken)",
+    "PBoC 800bn outright reverse repo, Politburo/CEWC dates, BoJ hike odds, Oracle earnings date not verified first-hand",
+    "Futures last-trading dates (SHFE 2612, NYMEX CLF27) per convention, not checked one by one"
   ],
-  "coverage_note": "W48 has no morning/evening archives and no new on-demand batch (on-demand since 2026-11-13; latest on-demand remains 20261116T202114+0800_93c27625d85bf63dcbcd99ddff992564). Candidates taken from the 2026-W47 weekly action list (upstream: 2026-11-13 morning Top5 and official on-demand 20261113T212247+0800_eecb5f16e8944699b8ddb6597fa6cefd). W46 weekly failed and is not backfilled. Market data fetched 2026-11-29 20:30-20:40 BJT from Yahoo historical tables, Eastmoney daily K, US Treasury yield CSVs, and crossed with T. Rowe Price / AP / Reuters / CNBC / Xinhua / NVIDIA Newsroom / Morningstar Data Talk / Newsquawk. Engines not read.",
+  "coverage_note": "W49 has no morning/evening archives (on-demand since 2026-11-13); one on-demand batch 20261202T211359+0800_f27566529a32b54be5080408b9b980e8 (cutoff 2026-12-02 21:00 BJT; global/commodities/china_equity/free; archive_status=verified). Candidates = 2026-W48 weekly action list B + that batch's opportunity board/observation cards. W46 weekly failed and is not backfilled. Market data fetched 2026-12-06 ~20:20-20:45 BJT from Tencent daily kline, Sina (FX, global continuous futures, inner futures settle field, US 5-minute bars), Cboe VIX CSV, Yahoo chart, US Treasury CSV (through 12-03), Kraken; crossed with AP/CNBC/Reuters/BLS/NBS/Morningstar-DJ Data Talk/Globicus/Newsquawk/Rigzone-Bloomberg/Kitco/StockTitan/Fed FOMC calendar. Engines not read directly.",
   "sources": [
     {
-      "title": "S&P 500 (^GSPC) Historical Data",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
-      "as_of": "2026-11-29 ~20:30 BJT",
+      "title": "Tencent Securities fqkline (US/A-share/HK indices and stocks)",
+      "publisher": "Tencent",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+      "as_of": "2026-12-06 ~20:30 BJT",
       "supports": [
-        "SPX daily/weekly"
+        "US equities",
+        "A-shares",
+        "HK"
       ]
     },
     {
-      "title": "NASDAQ-100 (^NDX) Historical Data",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5ENDX/history/",
-      "as_of": "2026-11-29",
+      "title": "Sina US 5-minute bars (MSFT, GOOGL)",
+      "publisher": "Sina Finance",
+      "url": "https://stock.finance.sina.com.cn/usstock/api/jsonp_v2.php/var%20_=/US_MinKService.getMinK",
+      "as_of": "2026-12-06 ~20:35 BJT",
       "supports": [
-        "NDX"
+        "AI pair 10:00 ET window"
       ]
     },
     {
-      "title": "CBOE Volatility Index (^VIX) Historical Data",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EVIX/history/",
-      "as_of": "2026-11-29",
+      "title": "Sina forex daily kline",
+      "publisher": "Sina Finance",
+      "url": "https://vip.stock.finance.sina.com.cn/forex/api/jsonp.php/var%20_=/NewForexService.getDayKLine",
+      "as_of": "2026-12-06",
+      "supports": [
+        "DXY",
+        "USDCNH",
+        "USDCNY",
+        "USDJPY",
+        "EURUSD"
+      ]
+    },
+    {
+      "title": "Sina global/inner futures daily kline",
+      "publisher": "Sina Finance",
+      "url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/",
+      "as_of": "2026-12-06",
+      "supports": [
+        "GC/CL/OIL/HG/SI continuous",
+        "CU/AU/SC/LU/EC/AL settle",
+        "CFFEX closes/OI",
+        "T2703"
+      ]
+    },
+    {
+      "title": "VIX History CSV",
+      "publisher": "Cboe",
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "as_of": "2026-12-06",
       "supports": [
         "VIX"
       ]
     },
     {
-      "title": "PHLX Semiconductor (^SOX) Historical Data",
+      "title": "Yahoo Finance chart API",
       "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5ESOX/history/",
-      "as_of": "2026-11-29",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX",
+      "as_of": "2026-12-06 ~20:40 BJT",
       "supports": [
-        "SOX"
+        "SOX",
+        "N225",
+        "SX5E",
+        "GC/HG/CNH cross-check"
       ]
     },
     {
-      "title": "MSFT / GOOGL / NVDA Historical Data",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MSFT/history/",
-      "as_of": "2026-11-29",
+      "title": "Daily Treasury Par / Real Yield Curve Rates CSV",
+      "publisher": "US Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/",
+      "as_of": "2026-12-06 (latest 12-03)",
       "supports": [
-        "single names",
-        "AI pair daily path"
+        "UST yields",
+        "10Y real"
       ]
     },
     {
-      "title": "Gold Dec 26 (GC=F) Historical Data",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/GC%3DF/history/",
-      "as_of": "2026-11-29",
+      "title": "Employment Situation — November 2026",
+      "publisher": "BLS",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "as_of": "2026-12-04 08:30 ET",
       "supports": [
-        "GC=F"
+        "NFP"
       ]
     },
     {
-      "title": "US Dollar Index (DX-Y.NYB) Historical Data",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
-      "as_of": "2026-11-29",
+      "title": "US suffers surprise job losses in November",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/",
+      "as_of": "2026-12-04",
       "supports": [
+        "NFP consensus/revisions"
+      ]
+    },
+    {
+      "title": "How major US stock indexes fared Friday 12/4/2026",
+      "publisher": "AP",
+      "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "as_of": "2026-12-04 16:18 ET",
+      "supports": [
+        "US index week"
+      ]
+    },
+    {
+      "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "as_of": "2026-12-04 16:25 ET",
+      "supports": [
+        "FedWatch claim",
+        "US close"
+      ]
+    },
+    {
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "as_of": "2026-12-04 19:09 ET",
+      "supports": [
+        "NVDA 10-Q"
+      ]
+    },
+    {
+      "title": "Oil falls after US employment declines, crude inventories build",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html",
+      "as_of": "2026-12-04 15:30 ET",
+      "supports": [
+        "WTI/Brent settle"
+      ]
+    },
+    {
+      "title": "Oil Ends Week Lower Amid Market Slump",
+      "publisher": "Rigzone (Bloomberg)",
+      "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/",
+      "as_of": "2026-12-04 15:43 ET",
+      "supports": [
+        "WTI/Brent settle",
+        "surplus claims"
+      ]
+    },
+    {
+      "title": "Daily Oil Market Summary — Dec 4, 2026",
+      "publisher": "World Oil Monitor",
+      "url": "https://worldoilmonitor.com/daily-oil-market-summary",
+      "as_of": "2026-12-04",
+      "supports": [
+        "WTI daily path"
+      ]
+    },
+    {
+      "title": "Front Month ICE Brent Crude Rose 0.87% This Week — Data Talk",
+      "publisher": "Morningstar/Dow Jones",
+      "url": "https://www.morningstar.com/news/dow-jones/202612046396/front-month-ice-brent-crude-rose-087-this-week-to-settle-at-9163-data-talk",
+      "as_of": "2026-12-04 15:17 ET",
+      "supports": [
+        "Brent week"
+      ]
+    },
+    {
+      "title": "Comex Gold Ends the Week 3.21% Higher at $3756.40 — Data Talk",
+      "publisher": "Morningstar/Dow Jones",
+      "url": "https://www.morningstar.com/news/dow-jones/202612046003/comex-gold-ends-the-week-321-higher-at-375640-data-talk",
+      "as_of": "2026-12-04 13:55 ET",
+      "supports": [
+        "gold"
+      ]
+    },
+    {
+      "title": "Comex Copper Ends the Week 1.11% Higher at $5.5780 — Data Talk",
+      "publisher": "Morningstar/Dow Jones",
+      "url": "https://www.morningstar.com/news/dow-jones/202612046008/comex-copper-ends-the-week-111-higher-at-55780-data-talk",
+      "as_of": "2026-12-04 13:55 ET",
+      "supports": [
+        "copper"
+      ]
+    },
+    {
+      "title": "Markets on December 4, 2026",
+      "publisher": "Globicus",
+      "url": "https://globicus.com/daily-markets-2026-12-04/",
+      "as_of": "2026-12-04",
+      "supports": [
+        "Friday UST 10Y 5.02% (media)",
         "DXY"
       ]
     },
     {
-      "title": "USD/CNH (USDCNH=X) Historical Data",
-      "publisher": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/USDCNH%3DX/history/",
-      "as_of": "2026-11-29",
-      "supports": [
-        "USD/CNH Friday close 6.6542"
-      ]
-    },
-    {
-      "title": "Daily Treasury Par Yield Curve Rates November 2026 CSV",
-      "publisher": "US Treasury",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202611?_format=csv&field_tdr_date_value_month=202611&type=daily_treasury_yield_curve",
-      "as_of": "2026-11-29",
-      "supports": [
-        "UST nominal yields"
-      ]
-    },
-    {
-      "title": "Daily Treasury Real Yield Curve Rates November 2026 CSV",
-      "publisher": "US Treasury",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202611?_format=csv&field_tdr_date_value_month=202611&type=daily_treasury_real_yield_curve",
-      "as_of": "2026-11-29",
-      "supports": [
-        "UST 10Y real yield"
-      ]
-    },
-    {
-      "title": "Global Markets Weekly Update",
-      "publisher": "T. Rowe Price",
-      "url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
-      "as_of": "2026-11-27",
-      "supports": [
-        "US index week closes",
-        "China/Europe/Japan week narrative",
-        "PCE/GDP/confidence",
-        "State Council",
-        "Section 301 claim"
-      ]
-    },
-    {
-      "title": "How major US stock indexes fared Friday 11/27/2026",
-      "publisher": "AP",
-      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2",
-      "as_of": "2026-11-27 13:45 EST",
-      "supports": [
-        "US Friday close / best week since April 2025"
-      ]
-    },
-    {
-      "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
-      "publisher": "Reuters via Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
-      "as_of": "2026-11-27 17:18",
-      "supports": [
-        "Nasdaq/Dow Friday closes",
-        "MU Friday claim"
-      ]
-    },
-    {
-      "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October",
-      "publisher": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-      "as_of": "2026-11-25 09:18 EST",
-      "supports": [
-        "PCE",
-        "GDP 4.3%",
-        "income/spending",
-        "claims",
-        "FedWatch claim"
-      ]
-    },
-    {
-      "title": "Treasury yields are higher as investors look ahead to payroll data",
-      "publisher": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html",
-      "as_of": "2026-11-27 13:04 EST",
-      "supports": [
-        "Friday yields path",
-        "bond early close 14:00 ET",
-        "NFP consensus claim"
-      ]
-    },
-    {
-      "title": "Oil notches first weekly gain in November on supply fears",
-      "publisher": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
-      "as_of": "2026-11-28 08:59 EST",
-      "supports": [
-        "WTI 83.08",
-        "Brent 95.44",
-        "weekly %",
-        "Hormuz/OPEC+ claims"
-      ]
-    },
-    {
-      "title": "Comex Copper Ends the Week 0.58% Higher at $5.5170 — Data Talk",
-      "publisher": "Morningstar / Dow Jones",
-      "url": "https://www.morningstar.com/news/dow-jones/202611274512/comex-copper-ends-the-week-058-higher-at-55170-data-talk",
-      "as_of": "2026-11-27 19:00",
-      "supports": [
-        "COMEX Dec copper weekly settle"
-      ]
-    },
-    {
-      "title": "港股27日涨2.11% 收报22694.77点",
-      "publisher": "Xinhua",
-      "url": "https://www.news.cn/gangao/20261127/e27d45d9f7c9447c87889042ace72867/c.html",
-      "as_of": "2026-11-27 18:03",
-      "supports": [
-        "HSI",
-        "HSCEI",
-        "HSTECH Friday"
-      ]
-    },
-    {
-      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-      "publisher": "NVIDIA Newsroom",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "as_of": "2026-11-23",
-      "supports": [
-        "Huang reinstatement"
-      ]
-    },
-    {
-      "title": "NVIDIA CORP Form 8-K filed November 23, 2026",
-      "publisher": "SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-      "as_of": "2026-11-23",
-      "supports": [
-        "8-K corroboration"
-      ]
-    },
-    {
-      "title": "Week in Focus Nov 30th-Dec 4th 2026",
+      "title": "Week in Focus: December 7-11th 2026",
       "publisher": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election",
-      "as_of": "2026-11-27 18:35 UTC",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp",
+      "as_of": "2026-12-04 21:50 UTC",
       "supports": [
-        "next-week calendar",
-        "Huang Senate hearing",
-        "OPEC+",
-        "China PMI consensus claim"
+        "calendar",
+        "ISM/NFP summaries"
       ]
     },
     {
-      "title": "Eastmoney index/futures daily K",
-      "publisher": "Eastmoney push2his",
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
-      "as_of": "2026-11-29 ~20:35 BJT",
+      "title": "FOMC meeting calendars",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "as_of": "2026-12-06",
       "supports": [
-        "A-share indices",
-        "CU2612",
-        "AL2701",
-        "AU2612 closes"
+        "FOMC Dec 8-9 with SEP"
+      ]
+    },
+    {
+      "title": "Earnings Calendar for the Week of December 7, 2026",
+      "publisher": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026",
+      "as_of": "2026-12-04",
+      "supports": [
+        "AVGO/ADBE/COST dates"
+      ]
+    },
+    {
+      "title": "Next Week in China: 7-11 December 2026",
+      "publisher": "Lundgreen's Investor Insights",
+      "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-7-11-december-2026/",
+      "as_of": "2026-12-04",
+      "supports": [
+        "China data calendar"
+      ]
+    },
+    {
+      "title": "2026年11月中国采购经理指数运行情况",
+      "publisher": "国家统计局",
+      "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "as_of": "2026-11-30 09:30 BJT",
+      "supports": [
+        "PMI"
+      ]
+    },
+    {
+      "title": "A股12-04收盘稿",
+      "publisher": "新浪财经 / 界面新闻 / 金投网",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-04/doc-inkayizs8781724.shtml",
+      "as_of": "2026-12-04 15:00+ BJT",
+      "supports": [
+        "turnover/breadth (media)"
+      ]
+    },
+    {
+      "title": "Kitco weekly gold survey",
+      "publisher": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
+      "as_of": "2026-12-04",
+      "supports": [
+        "spot gold path"
+      ]
+    },
+    {
+      "title": "Kraken OHLC XBT/USD",
+      "publisher": "Kraken",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
+      "as_of": "2026-12-06 ~20:40 BJT",
+      "supports": [
+        "BTC"
+      ]
+    },
+    {
+      "title": "On-demand batch 20261202T211359+0800_f27566529a32b54be5080408b9b980e8",
+      "publisher": "Global-Cross-Asset-Radar-Grok",
+      "url": "https://github.com/farfromexact/Global-Cross-Asset-Radar-Grok/tree/69b2561dc1e714be98975e064dbc11b5e5f4a128/reports/2026/12/02/20261202T211359+0800_f27566529a32b54be5080408b9b980e8",
+      "as_of": "2026-12-02 21:00 BJT",
+      "supports": [
+        "candidate cards"
       ]
     }
   ],
   "inputs": {
     "prior_reports": [
-      "reports/2026/11/2026-W47_weekly.md",
-      "reports/2026/11/2026-W47_weekly.json",
-      "reports/2026/11/2026-11-13_morning.json",
+      "reports/2026/11/2026-W48_weekly.md",
+      "reports/2026/11/2026-W48_weekly.json",
+      "reports/2026/12/02/20261202T211359+0800_f27566529a32b54be5080408b9b980e8/global.md",
+      "reports/2026/12/02/20261202T211359+0800_f27566529a32b54be5080408b9b980e8/commodities.md",
+      "reports/2026/12/02/20261202T211359+0800_f27566529a32b54be5080408b9b980e8/china_equity.md",
+      "reports/2026/12/02/20261202T211359+0800_f27566529a32b54be5080408b9b980e8/run_manifest.json",
       "latest/weekly.json",
       "status/weekly_latest.json",
-      "manifests/reports.json"
+      "manifests/reports.json",
+      "prompts/weekly_v1.md"
     ],
-    "repo_tip_at_research": "5cce1ef2c2ff05f95d39b4f9c58c333e0a876303"
+    "repo_tip_at_research": "69b2561dc1e714be98975e064dbc11b5e5f4a128"
   },
   "archive": {
-    "markdown_path": "reports/2026/11/2026-W48_weekly.md",
-    "json_path": "reports/2026/11/2026-W48_weekly.json",
+    "markdown_path": "reports/2026/12/2026-W49_weekly.md",
+    "json_path": "reports/2026/12/2026-W49_weekly.json",
     "latest_markdown_path": "latest/weekly.md",
     "latest_json_path": "latest/weekly.json",
     "status_path": "status/weekly_latest.json",
     "manifest_path": "manifests/reports.json",
     "prompt_path": "prompts/weekly_v1.md"
   },
-  "machine_execution_note": "Research and files built on box; archived to main by Cursor Cloud Agent fast-forward push (no PR, no force-push). No orders, no position sizes, no WeChat."
+  "machine_execution_note": "Research and files built on box; to be archived to main by Cursor Cloud Agent fast-forward push (no PR, no force-push). No orders, no position sizes, no WeChat."
 }
