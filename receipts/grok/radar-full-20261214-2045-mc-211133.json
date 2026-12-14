@@ -1,0 +1,20 @@
+{
+  "status": "archived",
+  "archive_format": "grok_text_archive_v3",
+  "archive_repository": "farfromexact/Global-Cross-Asset-Radar-Grok",
+  "run_id": "20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb",
+  "submission_sha256": "94366c2b2368fb824d145f6968faa9fb2be64d56ed5302b18e891c6cdcc0b294",
+  "manifest": {
+    "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/run_manifest.json",
+    "sha256": "f5a4357d656cadeed4350bd8301a2af57f14ec92ce5020c8da35c4f987ce686d"
+  },
+  "verification": "eight_report_files_read_back",
+  "research_quality": "not_certified_by_archive_tool",
+  "reports": {
+    "global": "https://github.com/farfromexact/Global-Cross-Asset-Radar-Grok/blob/main/reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/global.md",
+    "commodities": "https://github.com/farfromexact/Global-Cross-Asset-Radar-Grok/blob/main/reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/commodities.md",
+    "free": "https://github.com/farfromexact/Global-Cross-Asset-Radar-Grok/blob/main/reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/free.md",
+    "china_equity": "https://github.com/farfromexact/Global-Cross-Asset-Radar-Grok/blob/main/reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/china_equity.md"
+  },
+  "latest_promoted": true
+}
