@@ -1,0 +1,63 @@
+{
+  "archive_format": "grok_text_archive_v3",
+  "run_id": "20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb",
+  "archive_mode": "production",
+  "archive_repository": "farfromexact/Global-Cross-Asset-Radar-Grok",
+  "submitted_at_utc": "2026-12-14T13:11:40Z",
+  "source": {
+    "path": "inbox/grok/radar-full-20261214-2045-mc-211133.md",
+    "commit": "d2808fef5aa0443b4135bc5f6134e31a80b6f54b",
+    "submitted_at_utc": "2026-12-14T13:11:40Z"
+  },
+  "submission_sha256": "94366c2b2368fb824d145f6968faa9fb2be64d56ed5302b18e891c6cdcc0b294",
+  "archive_status": "prepared",
+  "research_provenance": {
+    "information_cutoff_utc": null,
+    "registry_commit": null,
+    "data_versions": null,
+    "note": "Research dates and citations remain in the original Markdown; not inferred from upload time."
+  },
+  "research_quality": "not_certified_by_archive_tool",
+  "reports": {
+    "global": {
+      "markdown": {
+        "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/global.md",
+        "sha256": "2807ec813e5ae7c386d850aad92f8fe3a2b8127cbe68f4182ac38d139a1c9444"
+      },
+      "json": {
+        "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/global.json",
+        "sha256": "b20498ab7dad5174c39d1eb32eb35a6f5cd0ae1622c3055ce842019687dd646f"
+      }
+    },
+    "commodities": {
+      "markdown": {
+        "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/commodities.md",
+        "sha256": "8803bb3b8f1b55d59fb1ec2bfa81cc9f89bd6b0e927f5bef62d4991045109a56"
+      },
+      "json": {
+        "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/commodities.json",
+        "sha256": "5b920560336fd5dd72c00037d1319d743ffb5523bdb1657426c89605fc1d569d"
+      }
+    },
+    "free": {
+      "markdown": {
+        "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/free.md",
+        "sha256": "9e28ab285841debfa68d01ef5ce7a49a3e726875e05bb80ef044db5a04790242"
+      },
+      "json": {
+        "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/free.json",
+        "sha256": "22d59a4ce83e6ac5aaa0912e56b6055de4d617316352caf073edab632a81b4c9"
+      }
+    },
+    "china_equity": {
+      "markdown": {
+        "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/china_equity.md",
+        "sha256": "f795cdcb54c028412638abf806776d04df6a492351d01630259c4be5baafd076"
+      },
+      "json": {
+        "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/china_equity.json",
+        "sha256": "478b49f473c5e42178452908b028e359ee7919d0188a9ae05a1f36453bdbe7d7"
+      }
+    }
+  }
+}
