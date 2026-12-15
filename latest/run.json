@@ -2,57 +2,57 @@
   "schema_version": "radar_latest_v2",
   "archive_mode": "production",
   "archive_repository": "farfromexact/Global-Cross-Asset-Radar-Grok",
-  "run_id": "20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb",
-  "submitted_at_utc": "2026-12-14T13:11:40Z",
+  "run_id": "20261215T214852+0800_6356aa6dc7809862a8b89c7320226229",
+  "submitted_at_utc": "2026-12-15T13:48:52Z",
   "manifest": {
-    "path": "reports/2026/12/14/20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb/run_manifest.json",
-    "sha256": "f5a4357d656cadeed4350bd8301a2af57f14ec92ce5020c8da35c4f987ce686d"
+    "path": "reports/2026/12/15/20261215T214852+0800_6356aa6dc7809862a8b89c7320226229/run_manifest.json",
+    "sha256": "e18728f7d44907efc4c5d5b11ee7a48964e2122d9d8712b2ccf53af1166deeef"
   },
   "report_runs": {
-    "global": "20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb",
-    "commodities": "20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb",
-    "free": "20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb",
-    "china_equity": "20261214T211140+0800_94366c2b2368fb824d145f6968faa9fb"
+    "global": "20261215T214852+0800_6356aa6dc7809862a8b89c7320226229",
+    "commodities": "20261215T214852+0800_6356aa6dc7809862a8b89c7320226229",
+    "free": "20261215T214852+0800_6356aa6dc7809862a8b89c7320226229",
+    "china_equity": "20261215T214852+0800_6356aa6dc7809862a8b89c7320226229"
   },
   "reports": {
     "global": {
       "markdown": {
         "path": "latest/global.md",
-        "sha256": "2807ec813e5ae7c386d850aad92f8fe3a2b8127cbe68f4182ac38d139a1c9444"
+        "sha256": "74cc7568c29a158f68fdfcbc3ecb8ccffe64f5c7fdbf2ff03d3516d88c8ba630"
       },
       "json": {
         "path": "latest/global.json",
-        "sha256": "b20498ab7dad5174c39d1eb32eb35a6f5cd0ae1622c3055ce842019687dd646f"
+        "sha256": "6451cf667c5fdf360b3c768e5e603d6e3893c5ce7f8f0da3ad42b0112daa3597"
       }
     },
     "commodities": {
       "markdown": {
         "path": "latest/commodities.md",
-        "sha256": "8803bb3b8f1b55d59fb1ec2bfa81cc9f89bd6b0e927f5bef62d4991045109a56"
+        "sha256": "b3d8192075143130ea78ba6eb301f5a50957d6b878dedeff99a69422e2623774"
       },
       "json": {
         "path": "latest/commodities.json",
-        "sha256": "5b920560336fd5dd72c00037d1319d743ffb5523bdb1657426c89605fc1d569d"
+        "sha256": "587cca918c9b4e98b41e695341ee83d70ecc00269f23b3335106297eadf4b1f3"
       }
     },
     "free": {
       "markdown": {
         "path": "latest/free.md",
-        "sha256": "9e28ab285841debfa68d01ef5ce7a49a3e726875e05bb80ef044db5a04790242"
+        "sha256": "6fd004c211089f13b5304de715a53580cc32624561725a6c6b718a0c0d01aae2"
       },
       "json": {
         "path": "latest/free.json",
-        "sha256": "22d59a4ce83e6ac5aaa0912e56b6055de4d617316352caf073edab632a81b4c9"
+        "sha256": "7149c68691471405dea8aeb17d0cd45df4cf8cd131b92ab22078cb545962c7d2"
       }
     },
     "china_equity": {
       "markdown": {
         "path": "latest/china_equity.md",
-        "sha256": "f795cdcb54c028412638abf806776d04df6a492351d01630259c4be5baafd076"
+        "sha256": "681e54793ac82705196634ac65f9adaea7643d054e07fc391d199ae2dabfc042"
       },
       "json": {
         "path": "latest/china_equity.json",
-        "sha256": "478b49f473c5e42178452908b028e359ee7919d0188a9ae05a1f36453bdbe7d7"
+        "sha256": "0723872fe559c9baf938bcb0f3eed0099eb15223f1808ef044b7c178214818e9"
       }
     }
   }
