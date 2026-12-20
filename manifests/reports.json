@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at_bjt": "2026-12-13T20:45:00+08:00",
+  "updated_at_bjt": "2026-12-20T20:45:00+08:00",
   "reports": [
     {
       "report_date": "2026-10-29",
@@ -830,8 +830,31 @@
       "commit_sha": null,
       "revision": 1,
       "coverage_note": "No W50 morning/evening archives and no on-demand batch in Grok repo (on-demand mode since 2026-11-13); candidates from W49 weekly action list B; sister-repo GPT batches OTHER_BOT_CLAIM only; W46 weekly failed and not archived."
+    },
+    {
+      "report_date": "2026-12-20",
+      "report_week": "2026-W51",
+      "edition": "weekly",
+      "generated_at_bjt": "2026-12-20T20:45:00+08:00",
+      "markdown_path": "reports/2026/12/2026-W51_weekly.md",
+      "json_path": "reports/2026/12/2026-W51_weekly.json",
+      "latest_markdown_path": "latest/weekly.md",
+      "latest_json_path": "latest/weekly.json",
+      "status_path": "status/weekly_latest.json",
+      "status": "published",
+      "archive_status": "success",
+      "ci_validation_status": "pending_or_unverified",
+      "regime": "w51_us_v_shaped_rebound_sox_reclaims_10000_vix_17_39_core_ppi_hot_0_4_ecb_boj_hikes_boe_5_4_hold_ust10y_4_98_dxy_106_44_brent_plus6_2_gold_feb_below_3700_china_flat_turnover_below_1_5tn_zn_short_triggered_gold_mes_mgc_invalidated_worth_taking_risk_false",
+      "worth_taking_risk": false,
+      "wechat_escalate": false,
+      "top_opportunity": null,
+      "hit_rate_triggered_among_resolved": 0.25,
+      "prompt_version": "weekly_v1",
+      "commit_sha": null,
+      "revision": 1,
+      "coverage_note": "No W51 morning/evening archives; three Grok on-demand batches (12-14 x2, 12-15 x1) counted as this radar's own output; 12-14 S&P long and SC2702 short superseded; sister-repo GPT batches OTHER_BOT_CLAIM only; W46 weekly failed and not archived."
     }
   ],
   "merge_note": "Preserved every existing morning/evening/weekly entry from the remote main manifest at a0bdeed3535f7a30197bca00b026527d8d56419e (17 entries through 2026-11-09 evening). Appended 2026-11-10 morning. No 2026-11-05 morning entry because that archive does not exist. No Saturday or Sunday daily entries. Do not invent a 2026-11-05 morning file.",
-  "note": "Appended 2026-11-13 morning. No 2026-11-05 morning entry because that archive does not exist. No Saturday or Sunday daily entries. Do not invent a 2026-11-05 morning file. Appended 2026-W47 weekly (2026-11-22). No 2026-W46 weekly entry because that run failed and was never archived. Appended 2026-W49 weekly (2026-12-06). Appended 2026-W50 weekly (2026-12-13)."
+  "note": "Appended 2026-11-13 morning. No 2026-11-05 morning entry because that archive does not exist. No Saturday or Sunday daily entries. Do not invent a 2026-11-05 morning file. Appended 2026-W47 weekly (2026-11-22). No 2026-W46 weekly entry because that run failed and was never archived. Appended 2026-W49 weekly (2026-12-06). Appended 2026-W50 weekly (2026-12-13). Appended 2026-W51 weekly (2026-12-20)."
 }
